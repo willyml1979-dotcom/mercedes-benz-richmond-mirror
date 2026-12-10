@@ -1,7 +1,7 @@
 {
   "dealership": "Mercedes Benz Richmond",
-  "generated_at": "2026-11-18T19:53:01",
-  "vehicle_count": 3141,
+  "generated_at": "2026-12-09T20:38:15",
+  "vehicle_count": 3554,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -15,6 +15,18 @@
       "name": "ADX Platinum Elite A-Spec2025 Acura",
       "vin": "3HDSA2H76SM100900",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ff4d47826ffc.html",
+      "condition": "used"
+    },
+    {
+      "name": "ADX Platinum Elite A-Spec2025 Acura",
+      "vin": "3HDSA2H74SM100149",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6a3ff9c0f228.html",
+      "condition": "used"
+    },
+    {
+      "name": "ILX A-Spec2016 Acura",
+      "vin": "19UDE2F89GA800913",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0139a7399ff3.html",
       "condition": "used"
     },
     {
@@ -90,9 +102,27 @@
       "condition": "used"
     },
     {
+      "name": "MDX A-Spec SH-AWD2019 Acura",
+      "vin": "5J8YD4H05KL805093",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7a26a111c224.html",
+      "condition": "used"
+    },
+    {
       "name": "MDX A-Spec SH-AWD2020 Acura",
       "vin": "5J8YD4H02LL802976",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8ec0dda78839.html",
+      "condition": "used"
+    },
+    {
+      "name": "MDX Platinum Elite SH-AWD2022 Acura",
+      "vin": "5J8YE1H85NL805908",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c894a6134e66.html",
+      "condition": "used"
+    },
+    {
+      "name": "MDX SH-AWD at A-Spec2022 Acura",
+      "vin": "5J8YE1H08NL805296",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1f5f6ed73499.html",
       "condition": "used"
     },
     {
@@ -132,6 +162,24 @@
       "condition": "used"
     },
     {
+      "name": "MDX Type S Ultra SH-AWD2024 Acura",
+      "vin": "5J8YD8H81RL800299",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8755df76979e.html",
+      "condition": "used"
+    },
+    {
+      "name": "MDX A-Spec SH-AWD2024 Acura",
+      "vin": "5J8YE1H00RL801524",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/80b2c980b1c1.html",
+      "condition": "used"
+    },
+    {
+      "name": "MDX Tech SH-AWD2024 Acura",
+      "vin": "5J8YE1H45RL801716",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a18a6ba45f75.html",
+      "condition": "used"
+    },
+    {
       "name": "MDX Platinum Elite A-Spec w/5000 lbs Trailer Hitch Pkg2025 Acura",
       "vin": "5J8YE1H95SL803080",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2ad49cd3fbc8.html",
@@ -144,9 +192,27 @@
       "condition": "used"
     },
     {
+      "name": "MDX A-Spec SH-AWD2025 Acura",
+      "vin": "5J8YE1H05SL801069",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/454aa6da4859.html",
+      "condition": "used"
+    },
+    {
       "name": "MDX Platinum Elite A-Spec SH-AWD2025 Acura",
       "vin": "5J8YE1H91SL800287",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e26d7cd9acbe.html",
+      "condition": "used"
+    },
+    {
+      "name": "MDX A-Spec SH-AWD2025 Acura",
+      "vin": "5J8YE1H0XSL801469",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0687fdf3c202.html",
+      "condition": "used"
+    },
+    {
+      "name": "MDX Platinum Elite A-Spec SH-AWD2025 Acura",
+      "vin": "5J8YE1H99SL800294",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1794a1d6d589.html",
       "condition": "used"
     },
     {
@@ -160,6 +226,14 @@
       "vin": "5J8YE1H00TL801353",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f94fb5af869f.html",
       "condition": "used"
+    },
+    {
+      "name": "RDX Tech at2015 Acura",
+      "vin": "5J8TB4H57FL804335",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/11e7422a0e0e.html",
+      "condition": "used",
+      "price": 21999.0,
+      "price_currency": "CAD"
     },
     {
       "name": "RDX Platinum Elite SH-AWD2019 Acura",
@@ -246,6 +320,24 @@
       "condition": "used"
     },
     {
+      "name": "RDX A-Spec SH-AWD2024 Acura",
+      "vin": "5J8TC2H6XRL801895",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a31c7d23d732.html",
+      "condition": "used"
+    },
+    {
+      "name": "RDX A-Spec AWD2024 Acura",
+      "vin": "5J8TC2H67RL805550",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b3a662da574d.html",
+      "condition": "used"
+    },
+    {
+      "name": "RDX Platinum Elite A-Spec AWD2024 Acura",
+      "vin": "5J8TC2H82RL801553",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b23bb81f4ce8.html",
+      "condition": "used"
+    },
+    {
       "name": "RDX A-Spec AWD2025 Acura",
       "vin": "5J8TC2H6XSL802339",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2db54ee0029d.html",
@@ -255,6 +347,18 @@
       "name": "RDX A-Spec AWD2025 Acura",
       "vin": "5J8TC2H68SL802954",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a73c94fd92f6.html",
+      "condition": "used"
+    },
+    {
+      "name": "RDX A-Spec AWD2025 Acura",
+      "vin": "5J8TC2H62SL803811",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7c3c6f392cfd.html",
+      "condition": "used"
+    },
+    {
+      "name": "RDX A-Spec SH-AWD2025 Acura",
+      "vin": "5J8TC2H66SL800555",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/20254b0d76ba.html",
       "condition": "used"
     },
     {
@@ -290,6 +394,12 @@
       "condition": "used"
     },
     {
+      "name": "Giulia Ti AWD2023 Alfa Romeo",
+      "vin": "ZARFANBN5P7669529",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/fc06fd508f2f.html",
+      "condition": "used"
+    },
+    {
       "name": "DB92007 Aston Martin",
       "vin": "SCFAD01A87GA07817",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f17c7d9d6cbc.html",
@@ -304,9 +414,23 @@
       "condition": "used"
     },
     {
+      "name": "A6 2.0 8sp Tiptronic Progressiv2014 Audi",
+      "vin": "WAUGFAFC3EN091003",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/317151a76026.html",
+      "condition": "used",
+      "price": 15999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "A6 3.0T Progressiv quattro2019 Audi",
       "vin": "WAUK2AF29KN056104",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d9dc56c7928c.html",
+      "condition": "used"
+    },
+    {
+      "name": "e-tron GT quattro2022 Audi",
+      "vin": "WAUFJBFW8N7009183",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2198a1ad6293.html",
       "condition": "used"
     },
     {
@@ -319,6 +443,12 @@
       "name": "Q3 45 2.0T Progressiv quattro 8sp Tiptronic2022 Audi",
       "vin": "WA1EECF34N1016806",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/56086764cff7.html",
+      "condition": "used"
+    },
+    {
+      "name": "Q32022 Audi",
+      "vin": "WA1AUCF31N1144535",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/27fdce652d3b.html",
       "condition": "used"
     },
     {
@@ -337,6 +467,18 @@
       "name": "Q4 e-tron Quattro2024 Audi",
       "vin": "WA1G2AFZ3RP001663",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f776cd220ea3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Q4 e-tron 55 quattro2024 Audi",
+      "vin": "WA1GUAFZ0RP061779",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/16961cb9d522.html",
+      "condition": "used"
+    },
+    {
+      "name": "Q5 2.0T Technik quattro 7sp S Tronic2018 Audi",
+      "vin": "WA1FNAFYXJ2136554",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f84b3f3eb7d8.html",
       "condition": "used"
     },
     {
@@ -376,6 +518,12 @@
       "condition": "used"
     },
     {
+      "name": "Q7 3.0T Komfort quattro 8sp Tiptronic2017 Audi",
+      "vin": "WA1VAAF73HD048099",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1dbd674986c9.html",
+      "condition": "used"
+    },
+    {
       "name": "Q7 3.0T Progressiv quattro 8sp Tiptronic2018 Audi",
       "vin": "WA1LAAF71JD001344",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/cd6685ddf28d.html",
@@ -391,6 +539,12 @@
       "name": "Q7 55 TFSI quattro2026 Audi",
       "vin": "WA1BVBF7XTD012867",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/da26077a305e.html",
+      "condition": "used"
+    },
+    {
+      "name": "Q8 3.0T Progressiv quattro 8sp Tiptronic2019 Audi",
+      "vin": "WA1AVAF14KD028837",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2f6ba31818ab.html",
       "condition": "used"
     },
     {
@@ -424,6 +578,12 @@
       "condition": "used"
     },
     {
+      "name": "RS 6 Avant 4.0T quattro 8sp Tiptronic2021 Audi",
+      "vin": "WUA1CAF25MN901600",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/72fe234b6066.html",
+      "condition": "used"
+    },
+    {
       "name": "RS 6 Avant 4.0T quattro 8sp S-tronic2022 Audi",
       "vin": "WUA1CBF28NN901033",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/40fa4f908e93.html",
@@ -436,9 +596,21 @@
       "condition": "used"
     },
     {
+      "name": "RS 6 Avant 4.0T quattro 8sp S-tronic2023 Audi",
+      "vin": "WUA1CBF29PN907457",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/170ef36f1ef6.html",
+      "condition": "used"
+    },
+    {
       "name": "RS 6 Avant performance 4.0 TFSI quattro2024 Audi",
       "vin": "WUA1DBF20RN904978",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1b274775a2ae.html",
+      "condition": "used"
+    },
+    {
+      "name": "RS 6 Avant performance 4.0 TFSI quattro2024 Audi",
+      "vin": "WUA1DBF20RN904978",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/cda2b696772e.html",
       "condition": "used"
     },
     {
@@ -472,6 +644,12 @@
       "condition": "used"
     },
     {
+      "name": "RS e-tron GT quattro2022 Audi",
+      "vin": "WAUAHBFW0N7900915",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/45f0896dabe0.html",
+      "condition": "used"
+    },
+    {
       "name": "S3 2.0T Progressiv Quattro2022 Audi",
       "vin": "WAUH3CGY7NA037083",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7fa9532457f5.html",
@@ -481,6 +659,18 @@
       "name": "S3 Progressiv quattro 7sp S tronic2024 Audi",
       "vin": "WAUH3CGY6RA116167",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/aa7cb7162acf.html",
+      "condition": "used"
+    },
+    {
+      "name": "S5 Sportback 3.0T Progressiv quattro 8sp Tiptronic2022 Audi",
+      "vin": "WAUA4CF58NA002610",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e0827683d50d.html",
+      "condition": "used"
+    },
+    {
+      "name": "S5 Sportback Technik quattro 8sp Tiptronic2024 Audi",
+      "vin": "WAUB4CF59RA069162",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e737c2161d43.html",
       "condition": "used"
     },
     {
@@ -499,6 +689,12 @@
       "name": "S7 2.9T MHEV quattro Ultra Tiptronic2020 Audi",
       "vin": "WAUPFAF2XLN035984",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e2d303b3bb39.html",
+      "condition": "used"
+    },
+    {
+      "name": "SQ5 3.0T Technik quattro 8sp Tiptronic2018 Audi",
+      "vin": "WA1C4AFY9J2106371",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ef51616a2aa7.html",
       "condition": "used"
     },
     {
@@ -532,15 +728,45 @@
       "condition": "used"
     },
     {
+      "name": "TT 2.0T qtro 6sp S tronic Rdstr2017 Audi",
+      "vin": "TRUT5CFV5H1019027",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a87c3395f9e4.html",
+      "condition": "used"
+    },
+    {
+      "name": "Bentayga Speed2026 Bentley",
+      "vin": "SJAAF2ZV3TC032586",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/11d69fef72d6.html",
+      "condition": "used"
+    },
+    {
       "name": "Continental GT W122016 Bentley",
       "vin": "SCBFU7ZA9GC055299",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8c4d91f6a53b.html",
       "condition": "used"
     },
     {
+      "name": "Continental GT2016 Bentley",
+      "vin": "SCBFU7ZA9GC055299",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0612f106cc18.html",
+      "condition": "used"
+    },
+    {
       "name": "330i xDrive Sedan (8D97)2018 BMW",
       "vin": "WBA8D9G5XJNU67800",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/236f956d2039.html",
+      "condition": "used"
+    },
+    {
+      "name": "330i xDrive Sedan2019 BMW",
+      "vin": "WBA5R7C59KFH08467",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9f721faf5466.html",
+      "condition": "used"
+    },
+    {
+      "name": "330i xDrive Sedan w/Premium Enhanced Package2021 BMW",
+      "vin": "3MW5R7J09M8C06722",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/982d93875a60.html",
       "condition": "used"
     },
     {
@@ -574,6 +800,12 @@
       "condition": "used"
     },
     {
+      "name": "5 Series 530e xDrive iPerformance2023 BMW",
+      "vin": "WBA33AG07PCM47298",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e239b97d1bef.html",
+      "condition": "used"
+    },
+    {
       "name": "530i xDrive Sedan2026 BMW",
       "vin": "WBA53FJ03TCW59592",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9dd8b94dc745.html",
@@ -598,6 +830,12 @@
       "condition": "used"
     },
     {
+      "name": "530i xDrive Sedan2026 BMW",
+      "vin": "WBA53FJ0XTCW35483",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/71784e19804e.html",
+      "condition": "used"
+    },
+    {
       "name": "640i xDrive Gran Turismo2019 BMW",
       "vin": "WBAJV6C58KBK08633",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0aee2fa531fd.html",
@@ -607,6 +845,12 @@
       "name": "i4 M502022 BMW",
       "vin": "WBY33AW00NFM82571",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b62b57047c98.html",
+      "condition": "used"
+    },
+    {
+      "name": "i4 eDrive352023 BMW",
+      "vin": "WBY43AW09PFR41667",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0f1cf2dccdd3.html",
       "condition": "used"
     },
     {
@@ -622,6 +866,30 @@
       "condition": "used"
     },
     {
+      "name": "i4 eDrive40 Gran Coupe2025 BMW",
+      "vin": "WBY23HD02SFU22911",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e753c2b42e7d.html",
+      "condition": "used"
+    },
+    {
+      "name": "i4 xDrive40 Gran Coupe w/Premium Essential Package2025 BMW",
+      "vin": "WBY43HD09SFV36140",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8ba00fb5f78b.html",
+      "condition": "used"
+    },
+    {
+      "name": "i4 eDrive40 Gran Coupe2026 BMW",
+      "vin": "WBY63HD02TFW08130",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/074409b4aa83.html",
+      "condition": "used"
+    },
+    {
+      "name": "i5 xDrive40 Sedan w/Premium Enhanced & M Sport Pro2025 BMW",
+      "vin": "WBY13HG07SCS89801",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3ae7feb5590c.html",
+      "condition": "used"
+    },
+    {
       "name": "iX xDrive502022 BMW",
       "vin": "WB523CF08NCK84472",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8c78dd94fed6.html",
@@ -634,6 +902,12 @@
       "condition": "used"
     },
     {
+      "name": "iX xDrive502022 BMW",
+      "vin": "WB523CF08NCK57658",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/71d584ea4cdd.html",
+      "condition": "used"
+    },
+    {
       "name": "iX M602023 BMW",
       "vin": "WB533CF07PCM58622",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9fd26fc74ad2.html",
@@ -643,6 +917,24 @@
       "name": "iX M602023 BMW",
       "vin": "WB533CF02PCM15404",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/65e82a7d9880.html",
+      "condition": "used"
+    },
+    {
+      "name": "iX xDrive50 w/Premium Enhanced Pkg2023 BMW",
+      "vin": "WB523CF08PCM32770",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/96df5a4f79e0.html",
+      "condition": "used"
+    },
+    {
+      "name": "iX xDrive402023 BMW",
+      "vin": "WB513CF02PCK42720",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0dbf59311006.html",
+      "condition": "used"
+    },
+    {
+      "name": "iX xDrive40 w/Premium Enhanced Package2023 BMW",
+      "vin": "WB513CF00PCK55417",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a0d3371b549c.html",
       "condition": "used"
     },
     {
@@ -694,6 +986,12 @@
       "condition": "used"
     },
     {
+      "name": "M4 Coupe2020 BMW",
+      "vin": "WBS4Y9C02LFJ55122",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/70d165b733e7.html",
+      "condition": "used"
+    },
+    {
       "name": "M4 Competition M xDrive2022 BMW",
       "vin": "WBS43AZ05NCK98044",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e0ce8628ab8e.html",
@@ -712,9 +1010,21 @@
       "condition": "used"
     },
     {
+      "name": "M440i xDrive Cabriolet2023 BMW",
+      "vin": "WBA63AT0XPCM35889",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/666f2a7e8909.html",
+      "condition": "used"
+    },
+    {
       "name": "M5 Sedan2025 BMW",
       "vin": "WBS83FK0XSCU12642",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a45dc478adf4.html",
+      "condition": "used"
+    },
+    {
+      "name": "M5 Sedan2025 BMW",
+      "vin": "WBS83FK0XSCU12642",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4d0ddf775736.html",
       "condition": "used"
     },
     {
@@ -730,6 +1040,26 @@
       "condition": "used",
       "price": 15699.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "X1 xDrive28i2014 BMW",
+      "vin": "WBAVL1C51EVR92599",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1809c8bd24ae.html",
+      "condition": "used",
+      "price": 12995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "X1 xDrive28i2016 BMW",
+      "vin": "WBXHT3C33GP884358",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b94d94f3b90d.html",
+      "condition": "used"
+    },
+    {
+      "name": "X1 xDrive28i2019 BMW",
+      "vin": "WBXHT3C57K5L91479",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/fbc6adb06b7e.html",
+      "condition": "used"
     },
     {
       "name": "X1 xDrive28i2021 BMW",
@@ -782,9 +1112,21 @@
       "condition": "used"
     },
     {
+      "name": "X5 xDrive35i2017 BMW",
+      "vin": "5UXKR0C55H0U54275",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8e8c55051a00.html",
+      "condition": "used"
+    },
+    {
       "name": "X5 xDrive35i - Clean low kms, no major accidents2018 BMW",
       "vin": "5UXKR0C56J0Y04406",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0f8a8c26eb96.html",
+      "condition": "used"
+    },
+    {
+      "name": "X5 xDrive40i2020 BMW",
+      "vin": "5UXCR6C06L9B71581",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e465b962eda5.html",
       "condition": "used"
     },
     {
@@ -842,6 +1184,20 @@
       "condition": "used"
     },
     {
+      "name": "Z4 sDrive30i Roadster2022 BMW",
+      "vin": "WBAHF3C06NWX76567",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1b5ea7d0fb12.html",
+      "condition": "used"
+    },
+    {
+      "name": "Verano Sedan2015 Buick",
+      "vin": "1G4PR5SK0F4182196",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e4c3c76de5ba.html",
+      "condition": "used",
+      "price": 8700.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "CT4 AWD V-Series2020 Cadillac",
       "vin": "1G6DH5RL8L0154564",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/85ec6c5a9f24.html",
@@ -868,6 +1224,18 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Escalade Platinum2016 Cadillac",
+      "vin": "1GYS4DKJ8GR250113",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d0b8209c349a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Escalade ESV Luxury2017 Cadillac",
+      "vin": "1GYS4HKJ8HR381759",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7d2934fa15a2.html",
+      "condition": "used"
+    },
+    {
       "name": "Escalade Premium Luxury - 1 owner, local2023 Cadillac",
       "vin": "1GYS4CKL9PR114939",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d288048a87d8.html",
@@ -886,9 +1254,21 @@
       "condition": "used"
     },
     {
+      "name": "XT5 AWD Luxury2019 Cadillac",
+      "vin": "1GYKNDRS1KZ142324",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f9bfb9b1c4a2.html",
+      "condition": "used"
+    },
+    {
       "name": "XT5 Sport AWD2021 Cadillac",
       "vin": "1GYKNGRS2MZ155233",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/97477de2e3fe.html",
+      "condition": "used"
+    },
+    {
+      "name": "Bolt Euv Premier2023 Chevrolet",
+      "vin": "1G1FZ6S09P4199058",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/52db3f3d60fd.html",
       "condition": "used"
     },
     {
@@ -924,6 +1304,12 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Equinox EV 4dr LT2025 Chevrolet",
+      "vin": "3GN7DLRR0SS120115",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/07fea2b3e770.html",
+      "condition": "used"
+    },
+    {
       "name": "Equinox AWD LT2024 Chevrolet",
       "vin": "3GNAXUEG4RL209780",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/218a207ad949.html",
@@ -948,6 +1334,12 @@
       "condition": "used"
     },
     {
+      "name": "Silverado 1500 Crew Cab Short Box 4-Wheel Drive LT Trail Boss2024 Chevrolet",
+      "vin": "3GCUDFEL7RG409102",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0127c2fc2faf.html",
+      "condition": "used"
+    },
+    {
       "name": "Silverado 1500 Crew Cab Short Box 4x4 LT2025 Chevrolet",
       "vin": "1GCPKDEK8SZ214033",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b7262528e81d.html",
@@ -963,6 +1355,24 @@
       "name": "Silverado 2500HD 4WD Crew Cab Standard Box LTZ2025 Chevrolet",
       "vin": "2GC1KPEY3S1117276",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/968829cd8047.html",
+      "condition": "used"
+    },
+    {
+      "name": "Silverado 3500HD LT2023 Chevrolet",
+      "vin": "1GC4YTEY7PF166131",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2288282ffe27.html",
+      "condition": "used"
+    },
+    {
+      "name": "Silverado 3500HD 4WD Crew Cab Standard Box High Country2025 Chevrolet",
+      "vin": "2GC4KVEY1S1222903",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/234aa644a5fd.html",
+      "condition": "used"
+    },
+    {
+      "name": "Sonic 5-door LT - 6AT2017 Chevrolet",
+      "vin": "1G1JD6SB6H4148872",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/cb3aeca89368.html",
       "condition": "used"
     },
     {
@@ -984,6 +1394,12 @@
       "condition": "used"
     },
     {
+      "name": "Tahoe 4x4 Premier 1LZ2023 Chevrolet",
+      "vin": "1GNSKSKD9PR528339",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2272819c04ad.html",
+      "condition": "used"
+    },
+    {
       "name": "Trailblazer FWD LT2024 Chevrolet",
       "vin": "KL79MPSL6RB046264",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3c5acbdc5ec7.html",
@@ -999,6 +1415,12 @@
       "name": "Trax FWD LT2022 Chevrolet",
       "vin": "KL7CJLSM8NB521570",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f757e8cffc43.html",
+      "condition": "used"
+    },
+    {
+      "name": "Trax FWD LT2022 Chevrolet",
+      "vin": "KL7CJLSM8NB521570",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0bef1f576b5f.html",
       "condition": "used"
     },
     {
@@ -1035,6 +1457,18 @@
       "name": "Charger R/T2022 Dodge",
       "vin": "2C3CDXCT3NH248749",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bb5e86b61090.html",
+      "condition": "used"
+    },
+    {
+      "name": "Charger R/T2022 Dodge",
+      "vin": "2C3CDXCT5NH259686",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0f06d46884b2.html",
+      "condition": "used"
+    },
+    {
+      "name": "Durango R/T2021 Dodge",
+      "vin": "1C4SDJCT9MC826343",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1e80f2c4d653.html",
       "condition": "used"
     },
     {
@@ -1096,6 +1530,18 @@
       "condition": "used"
     },
     {
+      "name": "Bronco 4-Door Everglades Advanced 4x42022 Ford",
+      "vin": "1FMEE5DH7NLB72953",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f7939733b33c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Bronco 4-Door Raptor Advanced 4X42022 Ford",
+      "vin": "1FMEE5JR6NLA51201",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/65a2a8b2dc72.html",
+      "condition": "used"
+    },
+    {
       "name": "Bronco Outer Banks 4 Door 4x42024 Ford",
       "vin": "1FMEE8BP2RLA61938",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e8956ec2632d.html",
@@ -1111,6 +1557,12 @@
       "name": "Bronco Outer Banks 4 Door 4x42024 Ford",
       "vin": "1FMEE8BP1RLA53491",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6dc1951935bf.html",
+      "condition": "used"
+    },
+    {
+      "name": "Bronco Outer Banks 4 Door 4x42024 Ford",
+      "vin": "1FMEE8BP2RLA61938",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8c64164fdc97.html",
       "condition": "used"
     },
     {
@@ -1131,6 +1583,26 @@
       "name": "Edge SE AWD2022 Ford",
       "vin": "2FMPK4G97NBB00277",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5577cd724409.html",
+      "condition": "used"
+    },
+    {
+      "name": "Edge SE AWD2022 Ford",
+      "vin": "2FMPK4G97NBB00277",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/cc79609576b9.html",
+      "condition": "used"
+    },
+    {
+      "name": "Escape XLT FWD2012 Ford",
+      "vin": "1FMCU0D72CKB96830",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bd900c859bd0.html",
+      "condition": "used",
+      "price": 7488.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Expedition Platinum2020 Ford",
+      "vin": "1FMJU1MT7LEB00831",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/61e66cf01208.html",
       "condition": "used"
     },
     {
@@ -1182,6 +1654,18 @@
       "condition": "used"
     },
     {
+      "name": "F-150 Tremor 4WD SuperCrew 5.5' Box2025 Ford",
+      "vin": "1FTFW4L81SFA48530",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/eb0137086784.html",
+      "condition": "used"
+    },
+    {
+      "name": "F-150 Tremor 4WD SuperCrew 5.5' Box2025 Ford",
+      "vin": "1FTFW4L80SFC59640",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/168f14e3f4a6.html",
+      "condition": "used"
+    },
+    {
       "name": "F-150 Tremor 4WD SuperCrew 5.5' Box2026 Ford",
       "vin": "1FTFW4L83TFA35960",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8624e167e78e.html",
@@ -1194,9 +1678,29 @@
       "condition": "used"
     },
     {
+      "name": "F-150 RAPTOR 4WD SuperCrew 5.5' Box2026 Ford",
+      "vin": "1FTFW1RG7TFA60812",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3f8428c85099.html",
+      "condition": "used"
+    },
+    {
       "name": "F150 Lightning 4x4 - SuperCrew LARIAT - 145 WB2023 Ford",
       "vin": "1FTEW1EP8PKF17867",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8acc22821443.html",
+      "condition": "used"
+    },
+    {
+      "name": "F150 4x2 - Regular Cab XLT - 122 WB2015 Ford",
+      "vin": "1FTEW1EG6FFB74418",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8fbd587c08d8.html",
+      "condition": "used",
+      "price": 19998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "F150 4x4 - Supercrew XLT - 145 WB2018 Ford",
+      "vin": "1FTEW1E58JFA39206",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b863b19b830f.html",
       "condition": "used"
     },
     {
@@ -1230,6 +1734,12 @@
       "condition": "used"
     },
     {
+      "name": "F350 4x4 - Crew Cab SRW Lariat - 160 WB2022 Ford",
+      "vin": "1FT8W3BT3NEC03906",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7a349f306238.html",
+      "condition": "used"
+    },
+    {
       "name": "Mustang Coupe GT Premium2017 Ford",
       "vin": "1FA6P8CF0H5321500",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2f45f6b0cf6f.html",
@@ -1245,6 +1755,12 @@
       "name": "Mustang GT Convertible2023 Ford",
       "vin": "1FATP8FF8P5109120",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a717c21eebdc.html",
+      "condition": "used"
+    },
+    {
+      "name": "Mustang Coupe GT2023 Ford",
+      "vin": "1FA6P8CF2P5305958",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c3d9f6c65cb6.html",
       "condition": "used"
     },
     {
@@ -1272,9 +1788,21 @@
       "condition": "used"
     },
     {
+      "name": "GV60 Sport2026 GENESIS",
+      "vin": "KMUKEDSB5TU030282",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/76327153e42f.html",
+      "condition": "used"
+    },
+    {
       "name": "GV70 2.5T Advanced Plus2022 GENESIS",
       "vin": "KMUMADTB8NU074413",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2668173f547f.html",
+      "condition": "used"
+    },
+    {
+      "name": "GV70 2.5T Advanced Plus2024 GENESIS",
+      "vin": "KMUMADTB7RU169907",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3e2e5434116d.html",
       "condition": "used"
     },
     {
@@ -1356,6 +1884,18 @@
       "condition": "used"
     },
     {
+      "name": "New Sierra 1500 Crew Cab 4x4 At4 Short Box2022 GMC",
+      "vin": "3GTPUEEL0NG532693",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/269747d0ae0e.html",
+      "condition": "used"
+    },
+    {
+      "name": "Sierra 1500 Crew Cab 4x4 PRO Standard Box2023 GMC",
+      "vin": "3GTPUAEK6PG126176",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/98e5b2fac8ba.html",
+      "condition": "used"
+    },
+    {
       "name": "Sierra 1500 Crew Cab Short Box 4-Wheel Drive AT42024 GMC",
       "vin": "3GTUUEE81RG331664",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4ed23b0d88ec.html",
@@ -1374,9 +1914,27 @@
       "condition": "used"
     },
     {
+      "name": "Sierra 1500 Crew Cab Short Box 4-Wheel Drive AT42024 GMC",
+      "vin": "3GTUUEE81RG331664",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1de5d09a5868.html",
+      "condition": "used"
+    },
+    {
       "name": "Sierra 1500 Crew Cab Short Box 4-Wheel Drive Denali Ultimate2026 GMC",
       "vin": "1GTUUHE8XTZ101002",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/826c0cae1773.html",
+      "condition": "used"
+    },
+    {
+      "name": "Sierra 1500 Crew Cab Short Box 4-Wheel Drive Denali2026 GMC",
+      "vin": "1GTUUHE89TZ106532",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7b79a6b83e38.html",
+      "condition": "used"
+    },
+    {
+      "name": "Sierra 1500 Crew Cab Short Box 4-Wheel Drive Denali Ultimate2026 GMC",
+      "vin": "1GTUUHE8XTZ101002",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c4fd77af574f.html",
       "condition": "used"
     },
     {
@@ -1391,6 +1949,12 @@
       "name": "Sierra 3500HD 4WD Crew Cab Medium Box AT42024 GMC",
       "vin": "1GT49VEY1RF273378",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4e48d5578a4e.html",
+      "condition": "used"
+    },
+    {
+      "name": "Terrain AWD Denali2020 GMC",
+      "vin": "3GKALXEX6LL108242",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a09e16305922.html",
       "condition": "used"
     },
     {
@@ -1418,6 +1982,18 @@
       "condition": "used"
     },
     {
+      "name": "Yukon 4WD 4dr Denali2024 GMC",
+      "vin": "1GKS2DKT6RR356192",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c757279b82d2.html",
+      "condition": "used"
+    },
+    {
+      "name": "Accord Sedan 1.5T Touring CVT2018 Honda",
+      "vin": "1HGCV1F98JA800293",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/73731f94c73b.html",
+      "condition": "used"
+    },
+    {
       "name": "Accord Sedan Touring CVT2021 Honda",
       "vin": "1HGCV1F95MA800367",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/42cc0ad4a31a.html",
@@ -1427,6 +2003,12 @@
       "name": "Accord Sport2022 Honda",
       "vin": "1HGCV1F37NA800674",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d871a8b77b33.html",
+      "condition": "used"
+    },
+    {
+      "name": "Accord Sedan 2.0 Sport 10AT2022 Honda",
+      "vin": "1HGCV2F36NA800218",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/86121d23e185.html",
       "condition": "used"
     },
     {
@@ -1484,6 +2066,18 @@
       "condition": "used"
     },
     {
+      "name": "Civic Hybrid Sport eCVT Sedan2025 Honda",
+      "vin": "2HGFE4F83SH013325",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/db8a295b2edb.html",
+      "condition": "used"
+    },
+    {
+      "name": "Civic Hybrid Sport eCVT Sedan2025 Honda",
+      "vin": "2HGFE4F86SH007616",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/30dac445db9f.html",
+      "condition": "used"
+    },
+    {
       "name": "Civic Hybrid Sport eCVT Sedan2026 Honda",
       "vin": "2HGFE4F84TH009933",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9b885d4de763.html",
@@ -1506,9 +2100,23 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Civic Sedan EX CVT2015 Honda",
+      "vin": "2HGFB2F5XFH041745",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/869e499e41f4.html",
+      "condition": "used",
+      "price": 14979.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Civic Sedan LX CVT2017 Honda",
       "vin": "2HGFC2F58HH021607",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e792accace8c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Civic Sedan LX2018 Honda",
+      "vin": "2HGFC2E59JH002832",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/87a973a3005e.html",
       "condition": "used"
     },
     {
@@ -1524,6 +2132,12 @@
       "condition": "used"
     },
     {
+      "name": "Civic Sedan LX CVT2020 Honda",
+      "vin": "2HGFC2F50LH002011",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e2e8983374c0.html",
+      "condition": "used"
+    },
+    {
       "name": "Civic Sedan LX CVT2022 Honda",
       "vin": "2HGFE2F21NH131068",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/42eceb5f0b52.html",
@@ -1533,6 +2147,12 @@
       "name": "Civic Hatchback Sport Touring 6MT2022 Honda",
       "vin": "19XFL1G82NE401678",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/09fcab8257e6.html",
+      "condition": "used"
+    },
+    {
+      "name": "Civic Sedan EX CVT2022 Honda",
+      "vin": "2HGFE2F39NH130291",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5899653ff0bc.html",
       "condition": "used"
     },
     {
@@ -1596,9 +2216,27 @@
       "condition": "used"
     },
     {
+      "name": "Civic Type R2025 Honda",
+      "vin": "JHMFL5G44SX800204",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4f52a9a8279e.html",
+      "condition": "used"
+    },
+    {
+      "name": "Civic Sport CVT Sedan2025 Honda",
+      "vin": "2HGFE2F55SH100637",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f0574d38e23e.html",
+      "condition": "used"
+    },
+    {
       "name": "Civic Type R2026 Honda",
       "vin": "JHMFL5G46TX800044",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b98dec0b2ff0.html",
+      "condition": "used"
+    },
+    {
+      "name": "Civic Sport CVT Sedan2026 Honda",
+      "vin": "2HGFE2F54TH112134",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/14dd59d8096e.html",
       "condition": "used"
     },
     {
@@ -1620,9 +2258,39 @@
       "condition": "used"
     },
     {
+      "name": "CR-V Hybrid EX-L AWD2024 Honda",
+      "vin": "2HKRS6H73RH221534",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a10c902f76ef.html",
+      "condition": "used"
+    },
+    {
+      "name": "CR-V Hybrid Touring AWD2024 Honda",
+      "vin": "2HKRS6H92RH212910",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ed2c94b4ed8e.html",
+      "condition": "used"
+    },
+    {
+      "name": "CR-V Hybrid EX-L AWD2025 Honda",
+      "vin": "2HKRS6H73SH201726",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a3ce3890fcd5.html",
+      "condition": "used"
+    },
+    {
       "name": "CR-V Hybrid Touring AWD2026 Honda",
       "vin": "2HKRS6H95TH222919",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/73e04a2024d8.html",
+      "condition": "used"
+    },
+    {
+      "name": "CR-V Hybrid Touring AWD2026 Honda",
+      "vin": "2HKRS6H99TH207114",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/503f70e031b1.html",
+      "condition": "used"
+    },
+    {
+      "name": "CR-V Hybrid Touring AWD2026 Honda",
+      "vin": "2HKRS6H95TH203495",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f22470f1afda.html",
       "condition": "used"
     },
     {
@@ -1632,6 +2300,12 @@
       "condition": "used",
       "price": 17880.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "CR-V LX AWD2018 Honda",
+      "vin": "2HKRW2H2XJH129245",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f5bef1f650c3.html",
+      "condition": "used"
     },
     {
       "name": "CR-V LX AWD CVT2019 Honda",
@@ -1664,9 +2338,27 @@
       "condition": "used"
     },
     {
+      "name": "CR-V LX 4WD2021 Honda",
+      "vin": "2HKRW2H21MH202328",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7b6168796b9a.html",
+      "condition": "used"
+    },
+    {
+      "name": "CR-V LX 4WD2021 Honda",
+      "vin": "2HKRW2H20MH202174",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/73cc626e82dc.html",
+      "condition": "used"
+    },
+    {
       "name": "CR-V EX-L 4WD2022 Honda",
       "vin": "2HKRW2H88NH206821",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e5273e38cc42.html",
+      "condition": "used"
+    },
+    {
+      "name": "CR-V Touring 4WD2022 Honda",
+      "vin": "2HKRW2H93NH216892",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d03cbe209d10.html",
       "condition": "used"
     },
     {
@@ -1694,6 +2386,12 @@
       "condition": "used"
     },
     {
+      "name": "CR-V Sport AWD2024 Honda",
+      "vin": "2HKRS4H58RH108391",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c507f64c2c2f.html",
+      "condition": "used"
+    },
+    {
       "name": "CR-V LX 2WD2025 Honda",
       "vin": "2HKRS3H29SH000125",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2fd160a8b4ed.html",
@@ -1703,6 +2401,24 @@
       "name": "CR-V LX 2WD2025 Honda",
       "vin": "2HKRS3H29SH000657",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4defa6fe97dc.html",
+      "condition": "used"
+    },
+    {
+      "name": "CR-V Sport AWD2025 Honda",
+      "vin": "2HKRS4H56SH110226",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/aa312ae3a203.html",
+      "condition": "used"
+    },
+    {
+      "name": "CR-V LX AWD2025 Honda",
+      "vin": "2HKRS4H27SH107597",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2ff99b09f548.html",
+      "condition": "used"
+    },
+    {
+      "name": "CR-V LX AWD2025 Honda",
+      "vin": "2HKRS4H29SH109447",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/77533c6b691d.html",
       "condition": "used"
     },
     {
@@ -1731,6 +2447,12 @@
       "condition": "used"
     },
     {
+      "name": "HR-V LX 2WD2023 Honda",
+      "vin": "3CZRZ1H30PM100845",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/53628eee4230.html",
+      "condition": "used"
+    },
+    {
       "name": "HR-V EX-L Navi AWD CVT2024 Honda",
       "vin": "3CZRZ2H74RM104960",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/567106fa59ed.html",
@@ -1752,6 +2474,12 @@
       "name": "HR-V LX 2WD CVT2025 Honda",
       "vin": "3CZRZ1H31SM101379",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/42efc6edabdf.html",
+      "condition": "used"
+    },
+    {
+      "name": "HR-V EX-L Navi AWD CVT2025 Honda",
+      "vin": "3CZRZ2H73SM105894",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c4619b51652e.html",
       "condition": "used"
     },
     {
@@ -1786,6 +2514,12 @@
       "name": "Odyssey EX-L Auto2024 Honda",
       "vin": "5FNRL6H64RB504169",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0d88c75212cc.html",
+      "condition": "used"
+    },
+    {
+      "name": "Odyssey Touring2024 Honda",
+      "vin": "5FNRL6H82RB503409",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7b1f430289e5.html",
       "condition": "used"
     },
     {
@@ -1831,6 +2565,24 @@
       "condition": "used"
     },
     {
+      "name": "Passport Trailsport2023 Honda",
+      "vin": "5FNYF8H67PB501312",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4a27f49af312.html",
+      "condition": "used"
+    },
+    {
+      "name": "Passport TrailSport Touring AWD2026 Honda",
+      "vin": "5FNYF9H89TB503046",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6cb758b6baeb.html",
+      "condition": "used"
+    },
+    {
+      "name": "PILOT TOURING HPD Package2023 Honda",
+      "vin": "5FNYG1H79PB504807",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/357a14f803c8.html",
+      "condition": "used"
+    },
+    {
       "name": "Pilot LX 2WD 5AT2011 Honda",
       "vin": "5FNYF3H95BB057126",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a902ba8e5624.html",
@@ -1848,6 +2600,12 @@
       "name": "Pilot V6 EXL NAVI 6AT AWD2017 Honda",
       "vin": "5FNYF6H73HB506909",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/fed0da28f8d4.html",
+      "condition": "used"
+    },
+    {
+      "name": "Pilot V6 EX 6AT AWD2017 Honda",
+      "vin": "5FNYF6H35HB507458",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/770a2ee5962d.html",
       "condition": "used"
     },
     {
@@ -1881,6 +2639,12 @@
       "condition": "used"
     },
     {
+      "name": "Pilot Touring 7P2022 Honda",
+      "vin": "5FNYF6H65NB507997",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f504ac5473c8.html",
+      "condition": "used"
+    },
+    {
       "name": "Pilot EX-L AWD2025 Honda",
       "vin": "5FNYG1H47SB506361",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e932bdd7b67e.html",
@@ -1896,6 +2660,12 @@
       "name": "Ridgeline Touring2019 Honda",
       "vin": "5FPYK3F74KB506171",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5baf27396fd1.html",
+      "condition": "used"
+    },
+    {
+      "name": "Ridgeline Touring2019 Honda",
+      "vin": "5FPYK3F74KB506171",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2c71e6418b07.html",
       "condition": "used"
     },
     {
@@ -1917,9 +2687,21 @@
       "condition": "used"
     },
     {
+      "name": "Elantra GT GL at2018 Hyundai",
+      "vin": "KMHH35LE8JU065442",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a7a87c2ef8ba.html",
+      "condition": "used"
+    },
+    {
       "name": "Elantra GT N Line Ultimate DCT2019 Hyundai",
       "vin": "KMHH55LC6KU089331",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ac3e8ea35091.html",
+      "condition": "used"
+    },
+    {
+      "name": "Elantra Hybrid Luxury2023 Hyundai",
+      "vin": "KMHLN4AJ0PU036900",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/01cd533e2f34.html",
       "condition": "used"
     },
     {
@@ -1941,9 +2723,39 @@
       "condition": "used"
     },
     {
+      "name": "Elantra Luxury2023 Hyundai",
+      "vin": "KMHLN4AG0PU505018",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b86b98a5aa52.html",
+      "condition": "used"
+    },
+    {
+      "name": "IONIQ 5 N AWD2025 Hyundai",
+      "vin": "KM8KNDA85SU004784",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/595f2e8bcfe4.html",
+      "condition": "used"
+    },
+    {
+      "name": "Ioniq 5 Preferred AWD Long Range2022 Hyundai",
+      "vin": "KM8KNDAF1NU061910",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3c4563c61ffc.html",
+      "condition": "used"
+    },
+    {
       "name": "IONIQ 5 Preferred2024 Hyundai",
       "vin": "KM8KRDDF7RU308286",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c1e2700a7bbb.html",
+      "condition": "used"
+    },
+    {
+      "name": "IONIQ 5 Preferred AWD Long Range2024 Hyundai",
+      "vin": "KM8KNDDF5RU303132",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/dec96f2146d7.html",
+      "condition": "used"
+    },
+    {
+      "name": "IONIQ 6 Preferred AWD Long Range w/Ultimate Pkg2025 Hyundai",
+      "vin": "KMHM54AC1SA102791",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7c56d232b4be.html",
       "condition": "used"
     },
     {
@@ -1962,6 +2774,12 @@
       "name": "Kona N Line AWD2022 Hyundai",
       "vin": "KM8K6CA33NU785143",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e4dddb783bb1.html",
+      "condition": "used"
+    },
+    {
+      "name": "Kona 1.6T N Line AWD2024 Hyundai",
+      "vin": "KM8HECA38RU060849",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/df2650472e74.html",
       "condition": "used"
     },
     {
@@ -2001,6 +2819,14 @@
       "condition": "used"
     },
     {
+      "name": "Santa Fe XL 3.3L AWD Premium2015 Hyundai",
+      "vin": "KM8SNDHF8FU130129",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/597736aa2b44.html",
+      "condition": "used",
+      "price": 12700.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Santa Fe Ultimate Calligraphy AWD 2.5T2021 Hyundai",
       "vin": "5NMS5DAL4MH326903",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/867ee6efd26d.html",
@@ -2013,9 +2839,21 @@
       "condition": "used"
     },
     {
+      "name": "Santa Fe 2.5T XRT AWD 7-Pass2024 Hyundai",
+      "vin": "5NMP3DGLXRH020184",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/81aae4a7d5f4.html",
+      "condition": "used"
+    },
+    {
       "name": "Santa Fe 1.6T Preferred Hybrid AWD 7-Pass2026 Hyundai",
       "vin": "KM8P2DG13TU174586",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c7dea8531f55.html",
+      "condition": "used"
+    },
+    {
+      "name": "Sonata Luxury2019 Hyundai",
+      "vin": "5NPE34AF5KH803058",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5e7cfd4e2c69.html",
       "condition": "used"
     },
     {
@@ -2043,9 +2881,21 @@
       "condition": "used"
     },
     {
+      "name": "Tucson AWD 2.0L Preferred Sun and Leather2021 Hyundai",
+      "vin": "KM8J3CA45MU358848",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3209f5981c76.html",
+      "condition": "used"
+    },
+    {
       "name": "Tucson N Line AWD2023 Hyundai",
       "vin": "KM8JCCAE8PU239589",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/623925a7a179.html",
+      "condition": "used"
+    },
+    {
+      "name": "Tucson AWD 2.5L N Line2023 Hyundai",
+      "vin": "KM8JCCAE8PU239589",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/afd43b6d93ec.html",
       "condition": "used"
     },
     {
@@ -2076,6 +2926,12 @@
       "name": "Q50 Sport2020 Infiniti",
       "vin": "JN1EV7AR8LM250017",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/94a47075c463.html",
+      "condition": "used"
+    },
+    {
+      "name": "Q60 3.0T Luxe AWD2018 Infiniti",
+      "vin": "JN1EV7EL8JM391947",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/496d25962a9c.html",
       "condition": "used"
     },
     {
@@ -2115,6 +2971,18 @@
       "condition": "used"
     },
     {
+      "name": "QX55 ESSENTIAL AWD2025 Infiniti",
+      "vin": "3PCAJ5KR9SF116151",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/fd1b48c18be9.html",
+      "condition": "used"
+    },
+    {
+      "name": "QX60 AWD Essential2020 Infiniti",
+      "vin": "5N1DL0MM6LC531871",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0d041ca14fb4.html",
+      "condition": "used"
+    },
+    {
       "name": "QX60 AWD LUXE2023 Infiniti",
       "vin": "5N1DL1FSXPC333110",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/12103725c673.html",
@@ -2133,9 +3001,21 @@
       "condition": "used"
     },
     {
+      "name": "QX80 AUTOGRAPH2026 Infiniti",
+      "vin": "JN8AZ3CC0T9620143",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d66c7df2a0b8.html",
+      "condition": "used"
+    },
+    {
       "name": "F-PACE P575 SVR 575 Edition Auto2025 Jaguar",
       "vin": "SADCZ2FE3SA752374",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3fdd0308d22e.html",
+      "condition": "used"
+    },
+    {
+      "name": "F-PACE P575 SVR 575 Edition Auto2025 Jaguar",
+      "vin": "SADCZ2FE6SA752126",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/69be7013a35c.html",
       "condition": "used"
     },
     {
@@ -2169,6 +3049,12 @@
       "condition": "used"
     },
     {
+      "name": "Gladiator 4x4 Rubicon2023 Jeep",
+      "vin": "1C6JJTBM8PL584201",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/267442d91c7c.html",
+      "condition": "used"
+    },
+    {
       "name": "Grand Cherokee 4X4 Laredo2023 Jeep",
       "vin": "1C4RJHAG1P8708834",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ec9f095a1222.html",
@@ -2199,9 +3085,21 @@
       "condition": "used"
     },
     {
+      "name": "Wrangler 4xe Sahara 4 Door 4x42024 Jeep",
+      "vin": "1C4RJXP63RW215681",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/536808e8259c.html",
+      "condition": "used"
+    },
+    {
       "name": "Wrangler Unlimited Rubicon2021 Jeep",
       "vin": "1C4JJXFM9MW835165",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/272db7b4b1b9.html",
+      "condition": "used"
+    },
+    {
+      "name": "Wrangler Unlimited Rubicon2021 Jeep",
+      "vin": "1C4JJXFM2MW721783",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/889f5d8df1b9.html",
       "condition": "used"
     },
     {
@@ -2259,6 +3157,12 @@
       "condition": "used"
     },
     {
+      "name": "Niro EV Premium Plus2023 Kia",
+      "vin": "KNDCR3L10P5060334",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/29c230f8aa5b.html",
+      "condition": "used"
+    },
+    {
       "name": "Rio EX at2018 Kia",
       "vin": "3KPA35AB9JE038893",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1d2a110c65a1.html",
@@ -2295,6 +3199,12 @@
       "condition": "used"
     },
     {
+      "name": "Soul EX2017 Kia",
+      "vin": "KNDJP3A55H7466943",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a74817da6900.html",
+      "condition": "used"
+    },
+    {
       "name": "Sportage SX Turbo2018 Kia",
       "vin": "KNDPRCA64J7380901",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/25d62e7528b9.html",
@@ -2304,6 +3214,12 @@
       "name": "Telluride SX AWD2020 Kia",
       "vin": "5XYP5DHC8LG045742",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e590faa85695.html",
+      "condition": "used"
+    },
+    {
+      "name": "Temerario2026 Lamborghini",
+      "vin": "ZHWCC1ZC6TLA02629",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/03cc6161cc2e.html",
       "condition": "used"
     },
     {
@@ -2343,6 +3259,18 @@
       "condition": "used"
     },
     {
+      "name": "Defender 110 P300 S (2)2023 Land Rover",
+      "vin": "SALEJ7EX8P2241507",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/77a48e7c7b6b.html",
+      "condition": "used"
+    },
+    {
+      "name": "Defender 130 P400 First Edition (2)2023 Land Rover",
+      "vin": "SALEVFEU4P2170889",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d98411fa8aa7.html",
+      "condition": "used"
+    },
+    {
       "name": "Defender 130 P500 V82024 Land Rover",
       "vin": "SALEBFFE9R2255732",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/eb1b23472a0b.html",
@@ -2376,6 +3304,12 @@
       "name": "Defender 110 P300 S2024 Land Rover",
       "vin": "SALEJ7EX8R2257676",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f68028e38784.html",
+      "condition": "used"
+    },
+    {
+      "name": "Defender 110 P500 SE2024 Land Rover",
+      "vin": "SALEPEFE3R2287507",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ef9ac117ccea.html",
       "condition": "used"
     },
     {
@@ -2427,9 +3361,33 @@
       "condition": "used"
     },
     {
+      "name": "Defender 110 P300 S2025 Land Rover",
+      "vin": "SALEJ7EXXS2471817",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/883128cc60f9.html",
+      "condition": "used"
+    },
+    {
       "name": "Defender 110 P635 OCTA2026 Land Rover",
       "vin": "SALEZEE9XT2512821",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/cedfc21dcd64.html",
+      "condition": "used"
+    },
+    {
+      "name": "Discovery Sport HSE Luxury2016 Land Rover",
+      "vin": "SALCT2BG9GH563966",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1d59332280e7.html",
+      "condition": "used"
+    },
+    {
+      "name": "Discovery Sport 286hp HSE Luxury2019 Land Rover",
+      "vin": "SALCT2GX5KH821014",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d669ed99e1a9.html",
+      "condition": "used"
+    },
+    {
+      "name": "Discovery Sport 237hp HSE2019 Land Rover",
+      "vin": "SALCR2FX8KH804952",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7a39b29845e4.html",
       "condition": "used"
     },
     {
@@ -2445,9 +3403,21 @@
       "condition": "used"
     },
     {
+      "name": "Discovery HSE Luxury2017 Land Rover",
+      "vin": "SALRHBBV5HA016925",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/586488878cce.html",
+      "condition": "used"
+    },
+    {
       "name": "Discovery HSE Luxury2018 Land Rover",
       "vin": "SALRT2RV8JA054384",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0e4f35db1dbf.html",
+      "condition": "used"
+    },
+    {
+      "name": "Discovery Diesel Td6 HSE2018 Land Rover",
+      "vin": "SALRR2RKXJA057307",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8e42debaafe6.html",
       "condition": "used"
     },
     {
@@ -2460,6 +3430,12 @@
       "name": "Discovery Diesel Td6 HSE2020 Land Rover",
       "vin": "SALRR2RK1L2424382",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6948304477db.html",
+      "condition": "used"
+    },
+    {
+      "name": "Discovery Diesel Td6 HSE2020 Land Rover",
+      "vin": "SALRR2RK1L2424382",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/122ac79d3536.html",
       "condition": "used"
     },
     {
@@ -2502,6 +3478,24 @@
       "name": "New Range Rover P530 AUTOBIOGRAPHY LWB 7-SEAT2024 Land Rover",
       "vin": "SALK1BE95RA205774",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f5d860f37829.html",
+      "condition": "used"
+    },
+    {
+      "name": "New Range Rover P400 SE SWB2024 Land Rover",
+      "vin": "SALKP9FU6RA096008",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c92534a616fd.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Evoque SE2017 Land Rover",
+      "vin": "SALVP2BG0HH248228",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/79c24d3fb741.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Evoque 237hp HSE DYNAMIC2018 Land Rover",
+      "vin": "SALVD2RX3JH299890",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/91dd431e5389.html",
       "condition": "used"
     },
     {
@@ -2567,6 +3561,12 @@
       "condition": "used"
     },
     {
+      "name": "Range Rover Sport V8 Supercharged Autobiography Dynamic (2)2019 Land Rover",
+      "vin": "SALWV2RE5KA875974",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/acce6edc2674.html",
+      "condition": "used"
+    },
+    {
       "name": "Range Rover Sport V8 Supercharged HSE Dynamic2020 Land Rover",
       "vin": "SALWR2SE8LA890954",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d77904e672f0.html",
@@ -2588,6 +3588,18 @@
       "name": "Range Rover Sport P400 HST2021 Land Rover",
       "vin": "SALWS2RUXMA790258",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/26b6e45dbd29.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Sport P400 HST2021 Land Rover",
+      "vin": "SALWS2RU7MA750896",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/297f2ce3eef3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Sport V8 Supercharged Autobiography Dynamic2021 Land Rover",
+      "vin": "SALWV2SE7MA786484",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7050bf9b0d54.html",
       "condition": "used"
     },
     {
@@ -2645,6 +3657,12 @@
       "condition": "used"
     },
     {
+      "name": "Range Rover Sport P400 Dynamic SE2024 Land Rover",
+      "vin": "SAL1M9FU1RA189099",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/40edfaf964c9.html",
+      "condition": "used"
+    },
+    {
       "name": "Range Rover Sport Dynamic SE2025 Land Rover",
       "vin": "SAL1L9FU7SA612437",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/43eb34caf4dc.html",
@@ -2699,6 +3717,18 @@
       "condition": "used"
     },
     {
+      "name": "Range Rover Sport P400 Dynamic SE2025 Land Rover",
+      "vin": "SAL1L9FU2SA427065",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d858ccd48efa.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Sport P400 Dynamic SE2025 Land Rover",
+      "vin": "SAL1L9FU6SA458092",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/27b20209f01c.html",
+      "condition": "used"
+    },
+    {
       "name": "Range Rover Sport P360 S- Local, one owner, no accidents2026 Land Rover",
       "vin": "SAL1J9EU3TA629213",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/dd31ec12999f.html",
@@ -2729,9 +3759,21 @@
       "condition": "used"
     },
     {
+      "name": "Range Rover Velar P300 R-Dynamic S2020 Land Rover",
+      "vin": "SALYK2FX9LA248364",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6625414e7425.html",
+      "condition": "used"
+    },
+    {
       "name": "Range Rover Velar P250 S2023 Land Rover",
       "vin": "SALYJ2EX1PA354821",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6d3f73ab07d7.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Velar P250 S2023 Land Rover",
+      "vin": "SALYJ2EX0PA351487",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d2c9ea27d1dd.html",
       "condition": "used"
     },
     {
@@ -2762,6 +3804,12 @@
       "name": "Range Rover Velar P250 Dynamic SE *Ltd Avail*2026 Land Rover",
       "vin": "SALYL2EX9TA814862",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b817117d9863.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Velar P250 Dynamic SE *Ltd Avail*2026 Land Rover",
+      "vin": "SALYL2EX3TA815344",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6257d920a144.html",
       "condition": "used"
     },
     {
@@ -2813,6 +3861,12 @@
       "condition": "used"
     },
     {
+      "name": "Range Rover 5.0L V8 Supercharged P525 HSE SWB2020 Land Rover",
+      "vin": "SALGS2SE7LA574650",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/38dc3fc0d3ce.html",
+      "condition": "used"
+    },
+    {
       "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2021 Land Rover",
       "vin": "SALGS2SE3MA421894",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a7f97f6bfc20.html",
@@ -2831,21 +3885,61 @@
       "condition": "used"
     },
     {
+      "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2021 Land Rover",
+      "vin": "SALGS2SE3MA421894",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a1580431c714.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover 5.0L V8 Supercharged P525 Westminster SWB2022 Land Rover",
+      "vin": "SALGS2SE5NA458673",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/991730671178.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover Autobiography2024 Land Rover",
+      "vin": "SALK1BE95RA205774",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/cfd1450a2435.html",
+      "condition": "used"
+    },
+    {
       "name": "Range Rover SE SWB - Executive Demo2025 Land Rover",
       "vin": "SALKP9E98SA291840",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d37b7eda69cd.html",
       "condition": "used"
     },
     {
-      "name": "Range Rover P530 SE SWB2025 Land Rover",
-      "vin": "SALKP9E91SA261319",
+      "name": "Pre-Owned Vehicles",
+      "vin": "W1NKM4HB5TF427937",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/96e0da8f59bc.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 67388.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Range Rover P550e SE SWB2025 Land Rover",
       "vin": "SALKP9F46SA304779",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/fbf5ac7a46ed.html",
+      "condition": "used"
+    },
+    {
+      "name": "Range Rover P530 SE SWB2025 Land Rover",
+      "vin": "SALKP9E91SA261319",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ff79acd3d7f6.html",
+      "condition": "used"
+    },
+    {
+      "name": "CT 200h CVT2015 Lexus",
+      "vin": "JTHKD5BH6F2223166",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1028a1bb8910.html",
+      "condition": "used",
+      "price": 21995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "ESh ES 300h2021 Lexus",
+      "vin": "58AB21B14MU012833",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/658aaf045566.html",
       "condition": "used"
     },
     {
@@ -2861,10 +3955,20 @@
       "condition": "used"
     },
     {
-      "name": "IS 300 AWD2024 Lexus",
-      "vin": "JTHC81F28R5054018",
+      "name": "IS 250 AWD 6A2014 Lexus",
+      "vin": "JTHCF1D2XE5001369",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/94e78c9f7d55.html",
+      "condition": "used",
+      "price": 23995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Pre-Owned Vehicles",
+      "vin": "W1NKM4HB5TF427937",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e8a41b8bfc31.html",
-      "condition": "used"
+      "condition": "used",
+      "price": 67388.0,
+      "price_currency": "CAD"
     },
     {
       "name": "LS 500 L AWD2018 Lexus",
@@ -2876,6 +3980,12 @@
       "name": "LX 6002024 Lexus",
       "vin": "JTJAB7CX6R4039842",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e4604026cc6b.html",
+      "condition": "used"
+    },
+    {
+      "name": "LX 6002025 Lexus",
+      "vin": "JTJMB7CX4S4082952",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/68c6b5e68732.html",
       "condition": "used"
     },
     {
@@ -2915,9 +4025,21 @@
       "condition": "used"
     },
     {
+      "name": "NXh NX 350h2025 Lexus",
+      "vin": "2T2GKCEZXSC045629",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a5a9dcc48d98.html",
+      "condition": "used"
+    },
+    {
       "name": "RX 350 8A2017 Lexus",
       "vin": "2T2BZMCA9HC099988",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f2d80c8cb12b.html",
+      "condition": "used"
+    },
+    {
+      "name": "RX 350 8A2017 Lexus",
+      "vin": "2T2BZMCA2HC127999",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f3775e3e2477.html",
       "condition": "used"
     },
     {
@@ -2945,15 +4067,37 @@
       "condition": "used"
     },
     {
-      "name": "RX 3502024 Lexus",
-      "vin": "2T2BAMCA8RC082401",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1f60aae06015.html",
+      "name": "RX 3502023 Lexus",
+      "vin": "2T2BAMCA1PC003230",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/36f10e356274.html",
       "condition": "used"
+    },
+    {
+      "name": "Pre-Owned Vehicles",
+      "vin": "W1NKM4HB5TF427937",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1f60aae06015.html",
+      "condition": "used",
+      "price": 67388.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RX 450h+2024 Lexus",
+      "vin": "JTJCJMGA5R2013244",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6c74f26d5df5.html",
+      "condition": "used"
+    },
+    {
+      "name": "Pre-Owned Vehicles",
+      "vin": "W1NKM4HB5TF427937",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/03b042a4e032.html",
+      "condition": "used",
+      "price": 67388.0,
+      "price_currency": "CAD"
     },
     {
       "name": "RX 3502025 Lexus",
       "vin": "2T2BAMCA6SC096478",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/03b042a4e032.html",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/40b94fb1b630.html",
       "condition": "used"
     },
     {
@@ -2975,15 +4119,33 @@
       "condition": "used"
     },
     {
+      "name": "RZ 450e2024 Lexus",
+      "vin": "JTJAAAAB9RA024227",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a54a5717d2e1.html",
+      "condition": "used"
+    },
+    {
       "name": "TXh TX 500h2025 Lexus",
       "vin": "5TDABAB63SS012827",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2f00ce013ca3.html",
       "condition": "used"
     },
     {
+      "name": "UXh 250h AWD2020 Lexus",
+      "vin": "JTHR9JBH1L2030864",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b0309e72b3c1.html",
+      "condition": "used"
+    },
+    {
       "name": "UXh 300h AWD2025 Lexus",
       "vin": "JTHUCJDHXS2010300",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a346f54ee7ea.html",
+      "condition": "used"
+    },
+    {
+      "name": "Aviator Reserve AWD2022 Lincoln",
+      "vin": "5LM5J7XC7NGL00413",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/179343807b95.html",
       "condition": "used"
     },
     {
@@ -2996,6 +4158,18 @@
       "name": "Nautilus AWD Reserve w/Ultimate & Tach Package2019 Lincoln",
       "vin": "2LMPJ8LP0KBL33058",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ba3a97ec816f.html",
+      "condition": "used"
+    },
+    {
+      "name": "Navigator L Reserve 4x42024 Lincoln",
+      "vin": "5LMJJ3LG1REL03969",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/280728ff83bf.html",
+      "condition": "used"
+    },
+    {
+      "name": "Navigator Reserve 4x42024 Lincoln",
+      "vin": "5LMJJ2LG8REL00433",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/36f6a302cef4.html",
       "condition": "used"
     },
     {
@@ -3017,6 +4191,30 @@
       "condition": "used"
     },
     {
+      "name": "GranTurismo 4.72018 Maserati",
+      "vin": "ZAM45VLA5J0271296",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1c2da42b48a9.html",
+      "condition": "used"
+    },
+    {
+      "name": "Levante S2017 Maserati",
+      "vin": "ZN661YUL3HX245645",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/af6e88d05ee1.html",
+      "condition": "used"
+    },
+    {
+      "name": "Quattroporte S Q4 GranLusso2017 Maserati",
+      "vin": "ZAM56RRL7H1197479",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1010cc5637fe.html",
+      "condition": "used"
+    },
+    {
+      "name": "CX-3 GX AWD at2016 Mazda",
+      "vin": "JM1DKBC71G0115135",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/77023ef4723e.html",
+      "condition": "used"
+    },
+    {
       "name": "CX-3 GS2020 Mazda",
       "vin": "JM1DKDC70L1462469",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8d65e0af1aa0.html",
@@ -3026,6 +4224,12 @@
       "name": "CX-30 GT AWD 2.5L I4 at2023 Mazda",
       "vin": "3MVDMBDY7PM589457",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/cb76af158007.html",
+      "condition": "used"
+    },
+    {
+      "name": "CX-30 GT AWD2025 Mazda",
+      "vin": "3MVDMBDM2SM772187",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/aa2321ad7830.html",
       "condition": "used"
     },
     {
@@ -3043,21 +4247,49 @@
       "condition": "used"
     },
     {
+      "name": "CX-5 GS AWD at2022 Mazda",
+      "vin": "JM3KFBCM8N0585748",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e8c15b43c035.html",
+      "condition": "used"
+    },
+    {
       "name": "CX-50 GT AWD2024 Mazda",
       "vin": "7MMVABDMXRN217020",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c0b6ea6012a7.html",
       "condition": "used"
     },
     {
-      "name": "CX-70 PHEV GS-L AWD2025 Mazda",
-      "vin": "JM3KJCHA4S1107495",
+      "name": "Pre-Owned Vehicles",
+      "vin": "W1NKM4HB5TF427937",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/659127a4b7d7.html",
+      "condition": "used",
+      "price": 67388.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "CX-9 GS-L AWD2021 Mazda",
+      "vin": "JM3TCBCY7M0452803",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bf1bf6c2bb59.html",
       "condition": "used"
     },
     {
-      "name": "CX-90 MHEV GT AWD2024 Mazda",
-      "vin": "JM3KKDHD2R1103999",
+      "name": "CX-9 GT AWD2021 Mazda",
+      "vin": "JM3TCBDY0M0452589",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/31f06bdc2cfd.html",
+      "condition": "used"
+    },
+    {
+      "name": "Pre-Owned Vehicles",
+      "vin": "W1NKM4HB5TF427937",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/fb6f72d01ef6.html",
+      "condition": "used",
+      "price": 67388.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "CX-90 MHEV GT2024 Mazda",
+      "vin": "JM3KKDHD2R1103999",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/826b304c8e52.html",
       "condition": "used"
     },
     {
@@ -3070,6 +4302,18 @@
       "name": "3 Sport GT at AWD I42023 Mazda",
       "vin": "3MZBPBDM0PM359396",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0525fcf78d6a.html",
+      "condition": "used"
+    },
+    {
+      "name": "3 Sport GS w/Luxury Package2025 Mazda",
+      "vin": "JM1BPALM7S1774235",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bbd9761ca59c.html",
+      "condition": "used"
+    },
+    {
+      "name": "3 Sport GT Auto i-ACTIV AWD2025 Mazda",
+      "vin": "JM1BPBMM7S1793694",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1619a2ca9722.html",
       "condition": "used"
     },
     {
@@ -3107,6 +4351,30 @@
       "condition": "used"
     },
     {
+      "name": "MX-30 EV GT FWD at2022 Mazda",
+      "vin": "JM1DRACB9N0100597",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0c0a8805a09d.html",
+      "condition": "used"
+    },
+    {
+      "name": "A220 4MATIC Sedan2019 Mercedes-Benz",
+      "vin": "WDD3G4FB5KW023952",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f785162cedb8.html",
+      "condition": "used"
+    },
+    {
+      "name": "A220 4MATIC Sedan2022 Mercedes-Benz",
+      "vin": "W1K3G4FB9NJ361100",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1d703ffd3326.html",
+      "condition": "used"
+    },
+    {
+      "name": "A35 AMG 4MATIC Sedan2022 Mercedes-Benz",
+      "vin": "W1K3G5BB0NJ353771",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f5374e0f8558.html",
+      "condition": "used"
+    },
+    {
       "name": "AMG GT C Roadster2018 Mercedes-Benz",
       "vin": "WDDYK8AA0JA014677",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4de053d0dc7b.html",
@@ -3125,9 +4393,33 @@
       "condition": "used"
     },
     {
+      "name": "AMG GT53 4MATIC+ Coupe (4-door)2024 Mercedes-Benz",
+      "vin": "W1K7X6BB3RV003895",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/06f86f82f930.html",
+      "condition": "used"
+    },
+    {
+      "name": "AMG GT55 Coupe (2-door)2024 Mercedes-Benz",
+      "vin": "W1KRJ8AB2RF003565",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2d27ae93c3b6.html",
+      "condition": "used"
+    },
+    {
       "name": "AMG GT55 4MATIC Coupe (2-door)2025 Mercedes-Benz",
       "vin": "W1KRJ8AB9SF008073",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8c58c636f706.html",
+      "condition": "used"
+    },
+    {
+      "name": "B250 Sports Tourer2016 Mercedes-Benz",
+      "vin": "WDDMH4GB2GJ389064",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/dd42c9f7aee1.html",
+      "condition": "used"
+    },
+    {
+      "name": "C300 4MATIC Coupe2017 Mercedes-Benz",
+      "vin": "WDDWJ4KB5HF440405",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d1337488c822.html",
       "condition": "used"
     },
     {
@@ -3155,15 +4447,45 @@
       "condition": "used"
     },
     {
+      "name": "C300 4MATIC Sedan2020 Mercedes-Benz",
+      "vin": "55SWF8EB4LU326955",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6ebfe7b2b494.html",
+      "condition": "used"
+    },
+    {
+      "name": "C300 4MATIC Sedan2020 Mercedes-Benz",
+      "vin": "55SWF8EB9LU331391",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4da232777fd2.html",
+      "condition": "used"
+    },
+    {
       "name": "C300 4MATIC Sedan2021 Mercedes-Benz",
       "vin": "W1KWF8EB9MR652592",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0d94cdfe76ba.html",
       "condition": "used"
     },
     {
+      "name": "C300 4MATIC Sedan2021 Mercedes-Benz",
+      "vin": "W1KWF8EB9MR652592",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/abd66d247368.html",
+      "condition": "used"
+    },
+    {
       "name": "C300 4MATIC Cabriolet2022 Mercedes-Benz",
       "vin": "W1KWK8EB2NG113479",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/09af95e01b04.html",
+      "condition": "used"
+    },
+    {
+      "name": "C300 4MATIC Sedan2022 Mercedes-Benz",
+      "vin": "W1KAF4HB2NR056272",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/768b813e25cb.html",
+      "condition": "used"
+    },
+    {
+      "name": "C300 4MATIC Sedan2022 Mercedes-Benz",
+      "vin": "W1KAF4HB3NR047032",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a5f56ae65119.html",
       "condition": "used"
     },
     {
@@ -3188,6 +4510,18 @@
       "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
       "vin": "W1KAF4HB8PR078621",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9eb3e1676645.html",
+      "condition": "used"
+    },
+    {
+      "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KAF4HB0PR094019",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/04f57d961b96.html",
+      "condition": "used"
+    },
+    {
+      "name": "C300 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KAF4HB3PR078588",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4dd444b22445.html",
       "condition": "used"
     },
     {
@@ -3239,9 +4573,27 @@
       "condition": "used"
     },
     {
+      "name": "C43 AMG 4MATIC Sedan2025 Mercedes-Benz",
+      "vin": "W1KAF8HB3SR291864",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/dafb7cfe9806.html",
+      "condition": "used"
+    },
+    {
+      "name": "C43 AMG 4MATIC Sedan2025 Mercedes-Benz",
+      "vin": "W1KAF8HB9SR287009",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/dbbca9be1be2.html",
+      "condition": "used"
+    },
+    {
       "name": "C63 S AMG Coupe Premium Package2020 Mercedes-Benz",
       "vin": "W1KWJ8HB5LG003201",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/899caea2a211.html",
+      "condition": "used"
+    },
+    {
+      "name": "C63 S AMG Coupe2020 Mercedes-Benz",
+      "vin": "W1KWJ8HB5LG003201",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2bc8e728c069.html",
       "condition": "used"
     },
     {
@@ -3259,9 +4611,41 @@
       "condition": "used"
     },
     {
+      "name": "CLA250 4MATIC Coupe2014 Mercedes-Benz",
+      "vin": "WDDSJ4EB9EN060043",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e2573431b286.html",
+      "condition": "used",
+      "price": 10995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "CLA250 4MATIC2016 Mercedes-Benz",
+      "vin": "WDDSJ4GB8GN354517",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c404616ecb5a.html",
+      "condition": "used"
+    },
+    {
       "name": "CLA250 4MATIC Coupe2018 Mercedes-Benz",
       "vin": "WDDSJ4GB5JN518703",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/374e66a1e310.html",
+      "condition": "used"
+    },
+    {
+      "name": "CLA250 4MATIC Coupe2019 Mercedes-Benz",
+      "vin": "WDDSJ4GB5KN747321",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ee3f59685867.html",
+      "condition": "used"
+    },
+    {
+      "name": "CLA250 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1K5J4HB2PN346876",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a1a4c0feb112.html",
+      "condition": "used"
+    },
+    {
+      "name": "CLA250 4MATIC Coupe2024 Mercedes-Benz",
+      "vin": "W1K5J4HB7RN473187",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/185f406841a0.html",
       "condition": "used"
     },
     {
@@ -3289,6 +4673,12 @@
       "condition": "used"
     },
     {
+      "name": "CLE300 4MATIC Cabriolet2024 Mercedes-Benz",
+      "vin": "W1KMK4HB0RF040166",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/45542303a504.html",
+      "condition": "used"
+    },
+    {
       "name": "CLE300 4MATIC Cabriolet2026 Mercedes-Benz",
       "vin": "W1KMK4HB8TF090417",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/865d7ee72756.html",
@@ -3301,6 +4691,12 @@
       "condition": "used"
     },
     {
+      "name": "CLE450 4MATIC Coupe2026 Mercedes-Benz",
+      "vin": "W1KMJ6BB1TF134149",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e066b9c767a0.html",
+      "condition": "used"
+    },
+    {
       "name": "CLE53 AMG 4MATIC+ Coupe2024 Mercedes-Benz",
       "vin": "W1KMJ6CB4RF030763",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8f220d32416a.html",
@@ -3310,6 +4706,12 @@
       "name": "CLE53 AMG 4MATIC+ Coupe2025 Mercedes-Benz",
       "vin": "W1KMJ6CB5SF064832",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bde05d731567.html",
+      "condition": "used"
+    },
+    {
+      "name": "CLE53 AMG 4MATIC+ Cabriolet2026 Mercedes-Benz",
+      "vin": "W1KMK6CB2TF112737",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ed1fb1777547.html",
       "condition": "used"
     },
     {
@@ -3333,11 +4735,25 @@
       "condition": "used"
     },
     {
+      "name": "CLS450 4MATIC Coupe2019 Mercedes-Benz",
+      "vin": "WDD2J5KB7KA011274",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6b07c39afd0c.html",
+      "condition": "used"
+    },
+    {
       "name": "E300 4MATIC Sedan2014 Mercedes-Benz",
       "vin": "WDDHF8BB0EB042345",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/643f1680309d.html",
       "condition": "used",
       "price": 15995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "E350 4MATIC Sedan2011 Mercedes-Benz",
+      "vin": "WDDHF8HB1BA451639",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0019309504bd.html",
+      "condition": "used",
+      "price": 10995.0,
       "price_currency": "CAD"
     },
     {
@@ -3367,6 +4783,12 @@
       "price_currency": "CAD"
     },
     {
+      "name": "E400 4MATIC Coupe2018 Mercedes-Benz",
+      "vin": "WDD1J6GB2JF008682",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/995bc15a86bd.html",
+      "condition": "used"
+    },
+    {
       "name": "E450 4MATIC Sedan2022 Mercedes-Benz",
       "vin": "W1KZF5KB9NB080093",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a34850c7ac7d.html",
@@ -3382,6 +4804,24 @@
       "name": "E450 4MATIC Sedan2026 Mercedes-Benz",
       "vin": "W1KLF6BB2TA240829",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2a1e98c3d44c.html",
+      "condition": "used"
+    },
+    {
+      "name": "E450 4MATIC Sedan2026 Mercedes-Benz",
+      "vin": "W1KLF6BB1TA222032",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5cab4d58e59a.html",
+      "condition": "used"
+    },
+    {
+      "name": "E53 AMG 4MATIC+ Sedan2019 Mercedes-Benz",
+      "vin": "WDDZF6BB9KA497981",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e5686d737ffd.html",
+      "condition": "used"
+    },
+    {
+      "name": "E53 4MATIC+ Coupe2022 Mercedes-Benz",
+      "vin": "W1K1J6BBXNF173506",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3662da1e5f5b.html",
       "condition": "used"
     },
     {
@@ -3451,15 +4891,45 @@
       "condition": "used"
     },
     {
+      "name": "EQE AMG 4MATIC Sedan2024 Mercedes-Benz",
+      "vin": "W1KEG5DB0RF050987",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d059de88898e.html",
+      "condition": "used"
+    },
+    {
       "name": "EQE350 4MATIC SUV (BEV)2023 Mercedes-Benz",
       "vin": "4JGGM1CB7PA012085",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8a660395033c.html",
       "condition": "used"
     },
     {
+      "name": "EQE350 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KEG1CB0PF037096",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/41ddce358a16.html",
+      "condition": "used"
+    },
+    {
       "name": "EQE350 4MATIC SUV2024 Mercedes-Benz",
       "vin": "4JGGM1CB1RA048017",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/eb3cb176953a.html",
+      "condition": "used"
+    },
+    {
+      "name": "EQE500 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KEG2CB2PF028129",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e7bf9fd99a48.html",
+      "condition": "used"
+    },
+    {
+      "name": "EQS AMG 4MATIC+ Sedan2023 Mercedes-Benz",
+      "vin": "W1KCG5FB4PA040879",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c7e1970deb6e.html",
+      "condition": "used"
+    },
+    {
+      "name": "EQS580 4MATIC Sedan2023 Mercedes-Benz",
+      "vin": "W1KCG4EB6PA038580",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/408e8a0e594a.html",
       "condition": "used"
     },
     {
@@ -3543,9 +5013,27 @@
       "condition": "used"
     },
     {
+      "name": "G63 AMG SUV2020 Mercedes-Benz",
+      "vin": "W1NYC7HJ6LX364587",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0adccde05cee.html",
+      "condition": "used"
+    },
+    {
+      "name": "G63 AMG SUV2020 Mercedes-Benz",
+      "vin": "W1NYC7HJ2LX348497",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d0d6d0b438ba.html",
+      "condition": "used"
+    },
+    {
       "name": "G63 AMG SUV2021 Mercedes-Benz",
       "vin": "W1NYC7HJ0MX368216",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/47cb3c8ce8a3.html",
+      "condition": "used"
+    },
+    {
+      "name": "G63 AMG SUV2021 Mercedes-Benz",
+      "vin": "W1NYC7HJ2MX421143",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bf8c2f0b1b4a.html",
       "condition": "used"
     },
     {
@@ -3561,15 +5049,45 @@
       "condition": "used"
     },
     {
+      "name": "G63 AMG SUV2023 Mercedes-Benz",
+      "vin": "W1NYC7HJ2PX469939",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a9891ead87f8.html",
+      "condition": "used"
+    },
+    {
       "name": "G63 AMG SUV2024 Mercedes-Benz",
       "vin": "W1NYC7HJ2RX502103",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9589ca5d0876.html",
       "condition": "used"
     },
     {
+      "name": "G63 AMG SUV2026 Mercedes-Benz",
+      "vin": "W1NWH5AB8TX065070",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/116371a64673.html",
+      "condition": "used"
+    },
+    {
+      "name": "G63 AMG SUV2026 Mercedes-Benz",
+      "vin": "W1NWH5AB1TX092028",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e3c1d4703ef4.html",
+      "condition": "used"
+    },
+    {
+      "name": "G65 AMG SUV2016 Mercedes-Benz",
+      "vin": "WDCYC7FF4GX255986",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3055a1c722d4.html",
+      "condition": "used"
+    },
+    {
       "name": "G65 AMG SUV2017 Mercedes-Benz",
       "vin": "WDCYC7FF9HX276625",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/612910ab6f6d.html",
+      "condition": "used"
+    },
+    {
+      "name": "G65 AMG SUV2017 Mercedes-Benz",
+      "vin": "WDCYC7FF9HX276625",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f6cd20429717.html",
       "condition": "used"
     },
     {
@@ -3637,6 +5155,12 @@
       "condition": "used"
     },
     {
+      "name": "GLA250 4MATIC SUV2025 Mercedes-Benz",
+      "vin": "W1N4N4HBXSJ676476",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4724d580cc7f.html",
+      "condition": "used"
+    },
+    {
       "name": "GLA250 SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB3TJ773827",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/01d9d1884f18.html",
@@ -3658,6 +5182,18 @@
       "name": "GLA250 4MATIC SUV2026 Mercedes-Benz",
       "vin": "W1N4N4HB8TJ781356",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a0cf60438485.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLA250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB9TJ761746",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d322ea2e19e0.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLA250 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1N4N4HB7TJ761616",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c5fc364b217d.html",
       "condition": "used"
     },
     {
@@ -3706,6 +5242,12 @@
       "name": "GLB250 4MATIC SUV2022 Mercedes-Benz",
       "vin": "W1N4M4HBXNW253004",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c231328a7d53.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLB250 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "W1N4M4HB8NW235679",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/250e0dd38991.html",
       "condition": "used"
     },
     {
@@ -3919,6 +5461,36 @@
       "condition": "used"
     },
     {
+      "name": "GLC300 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "W1N0G8EB7NV363788",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/04dea61ab342.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC300 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "W1N0G8EB9NV390443",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/fb07d0b9c7b7.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC300 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "W1N0G8EB0NV393053",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ef52ab6c67fa.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC300 4MATIC Coupe2022 Mercedes-Benz",
+      "vin": "W1N0G8EB6NG050185",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f894a8069d88.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC300 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "W1N0G8EB6NG066841",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/04ca17160ad7.html",
+      "condition": "used"
+    },
+    {
       "name": "GLC300 4MATIC SUV2023 Mercedes-Benz",
       "vin": "W1NKM4HB7PF040179",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f5f31956eaca.html",
@@ -3961,9 +5533,27 @@
       "condition": "used"
     },
     {
+      "name": "GLC300 4MATIC SUV2023 Mercedes-Benz",
+      "vin": "W1NKM4HB1PF046527",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f7cfd7002d0f.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC300 4MATIC Coupe2023 Mercedes-Benz",
+      "vin": "W1N0J8EB7PG153331",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6e17984667f6.html",
+      "condition": "used"
+    },
+    {
       "name": "GLC300 4MATIC SUV2024 Mercedes-Benz",
       "vin": "W1NKM4HB5RF180735",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/64bd7be3f5bb.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC300 4MATIC SUV2024 Mercedes-Benz",
+      "vin": "W1NKM4HB8RF178879",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/dd3cfbc1689b.html",
       "condition": "used"
     },
     {
@@ -3976,6 +5566,12 @@
       "name": "GLC300 4MATIC SUV2025 Mercedes-Benz",
       "vin": "W1NKM4HB5SF408786",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5dd11920422b.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC300 4MATIC SUV2025 Mercedes-Benz",
+      "vin": "W1NKM4HBXSF329680",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/881dbcf9a752.html",
       "condition": "used"
     },
     {
@@ -4021,6 +5617,18 @@
       "condition": "used"
     },
     {
+      "name": "GLC300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB9TF536174",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/84becafbc1b3.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC300 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "W1NKM4HB3TF436443",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9d19bfea0e2c.html",
+      "condition": "used"
+    },
+    {
       "name": "GLC350e 4MATIC SUV2020 Mercedes-Benz",
       "vin": "W1N0G5DB2LV252806",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1bc6c7404a79.html",
@@ -4045,6 +5653,12 @@
       "condition": "used"
     },
     {
+      "name": "GLC43 AMG 4MATIC SUV2017 Mercedes-Benz",
+      "vin": "WDC0G6EB6HV003583",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4a10be9cee8a.html",
+      "condition": "used"
+    },
+    {
       "name": "GLC43 AMG 4MATIC SUV2018 Mercedes-Benz",
       "vin": "WDC0G6EB3JF390979",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/53bf892ba78b.html",
@@ -4054,6 +5668,12 @@
       "name": "GLC43 AMG 4MATIC SUV2018 Mercedes-Benz",
       "vin": "WDC0G6EB4JF438389",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/935efdf7b28f.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLC43 AMG 4MATIC SUV2018 Mercedes-Benz",
+      "vin": "WDC0G6EB9JF444804",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8ad26e635695.html",
       "condition": "used"
     },
     {
@@ -4099,6 +5719,12 @@
       "condition": "used"
     },
     {
+      "name": "GLE350 4MATIC SUV2020 Mercedes-Benz",
+      "vin": "4JGFB4KBXLA210285",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f72208f9a4d3.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE350 4MATIC SUV2021 Mercedes-Benz",
       "vin": "4JGFB4KB2MA475087",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1867ff574a4e.html",
@@ -4123,9 +5749,21 @@
       "condition": "used"
     },
     {
+      "name": "GLE350 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "4JGFB4KB0NA700110",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/074b1d314d95.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE350 4MATIC SUV2024 Mercedes-Benz",
       "vin": "4JGFB4FB0RA987951",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ea3ec661ef5e.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE350 4MATIC SUV2024 Mercedes-Benz",
+      "vin": "4JGFB4FB0RA987951",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4fe092b32c9e.html",
       "condition": "used"
     },
     {
@@ -4153,6 +5791,24 @@
       "condition": "used"
     },
     {
+      "name": "GLE350 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFB4FB3TB533419",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8cc8dcef8029.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE350 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFB4FB6TB532023",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/41d26f7c8c75.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE350 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFB4FB6TB522625",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d0475199ec5f.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE350d 4MATIC2016 Mercedes-Benz",
       "vin": "4JGDA2EB5GA808588",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/99c6614e9171.html",
@@ -4174,6 +5830,18 @@
       "name": "GLE400 4MATIC SUV2018 Mercedes-Benz",
       "vin": "4JGDA5GB3JB016813",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/817a20147cc5.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE400 4MATIC SUV2018 Mercedes-Benz",
+      "vin": "4JGDA5GB5JB123832",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5532f72e17d2.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE400 4MATIC SUV2018 Mercedes-Benz",
+      "vin": "4JGDA5GB2JB134108",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/615d255d0f6c.html",
       "condition": "used"
     },
     {
@@ -4201,6 +5869,12 @@
       "condition": "used"
     },
     {
+      "name": "GLE450 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "4JGFB5KB0NA709136",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0c4408ee4f7b.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE450 4MATIC SUV2023 Mercedes-Benz",
       "vin": "4JGFB5KB3PA946710",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f27cf21b2d20.html",
@@ -4225,9 +5899,33 @@
       "condition": "used"
     },
     {
+      "name": "GLE450 4MATIC SUV2023 Mercedes-Benz",
+      "vin": "4JGFB5KB6PA938391",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a3054294d162.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE450 4MATIC SUV2024 Mercedes-Benz",
+      "vin": "4JGFB5KB8RB219799",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b50a577b6d1d.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE450 4MATIC SUV2024 Mercedes-Benz",
+      "vin": "4JGFB5KB1RB178321",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/88e6b3c22963.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE450 4MATIC Coupe2025 Mercedes-Benz",
       "vin": "4JGFD5KB8SB308644",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2c0d7f9e1fcd.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE450 4MATIC SUV2025 Mercedes-Benz",
+      "vin": "4JGFB5KB3SB314356",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ba7f76e95cfe.html",
       "condition": "used"
     },
     {
@@ -4240,6 +5938,12 @@
       "name": "GLE450 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFB5KB7TB578682",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c359126ed9ea.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE450 4MATIC SUV2026 Mercedes-Benz",
+      "vin": "4JGFB5KB2TB671092",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4f17122cf0e1.html",
       "condition": "used"
     },
     {
@@ -4261,6 +5965,12 @@
       "condition": "used"
     },
     {
+      "name": "GLE53 4MATIC+ Coupe2021 Mercedes-Benz",
+      "vin": "4JGFD6BB4MA376552",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a05947a63539.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE53 4MATIC+ Coupe2022 Mercedes-Benz",
       "vin": "4JGFD6BBXNA655697",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f341265e6aa9.html",
@@ -4273,6 +5983,12 @@
       "condition": "used"
     },
     {
+      "name": "GLE53 4MATIC+ SUV2023 Mercedes-Benz",
+      "vin": "4JGFB6BBXPA947651",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e5a1ab413da4.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE53 4MATIC+ SUV2024 Mercedes-Benz",
       "vin": "4JGFB6BB4RB069700",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a78aa33ca4c6.html",
@@ -4282,6 +5998,18 @@
       "name": "GLE53 4MATIC+ Coupe2025 Mercedes-Benz",
       "vin": "4JGFD6BB8SB322730",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/213808445455.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE53 4MATIC+ Coupe2025 Mercedes-Benz",
+      "vin": "4JGFD6BB5SB481639",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8d2d27b4d69d.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE53 4MATIC+ Coupe2025 Mercedes-Benz",
+      "vin": "4JGFD6BB8SB322730",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/14316b23fdc6.html",
       "condition": "used"
     },
     {
@@ -4309,6 +6037,12 @@
       "condition": "used"
     },
     {
+      "name": "GLE63 S 4MATIC+ SUV2023 Mercedes-Benz",
+      "vin": "4JGFB8KB5PA916092",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/568e0de3cc9f.html",
+      "condition": "used"
+    },
+    {
       "name": "GLE63 S 4MATIC+ SUV2024 Mercedes-Benz",
       "vin": "4JGFB8KB1RB100249",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c65597511ef3.html",
@@ -4324,6 +6058,18 @@
       "name": "GLE63 S 4MATIC+ Coupe2021 Mercedes-Benz",
       "vin": "4JGFD8KB9MA535805",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3508ba1ee33d.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE63 S 4MATIC+ Coupe2021 Mercedes-Benz",
+      "vin": "4JGFD8KB6MA394627",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1cc80b3d69cc.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLE63 S 4MATIC+ Coupe2023 Mercedes-Benz",
+      "vin": "4JGFD8KB4PA917423",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7e33aa6ffc87.html",
       "condition": "used"
     },
     {
@@ -4359,6 +6105,18 @@
       "condition": "used"
     },
     {
+      "name": "GLS450 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "4JGFF5KE1NA608802",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b5fc6028a6e4.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLS450 4MATIC SUV2022 Mercedes-Benz",
+      "vin": "4JGFF5KE7NA723453",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c31c76e87b6e.html",
+      "condition": "used"
+    },
+    {
       "name": "GLS450 4MATIC SUV2023 Mercedes-Benz",
       "vin": "4JGFF5KEXPA974888",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e779a25ca5eb.html",
@@ -4371,6 +6129,24 @@
       "condition": "used"
     },
     {
+      "name": "GLS450 4MATIC SUV2023 Mercedes-Benz",
+      "vin": "4JGFF5KE4PA856965",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/579a0a71c70a.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLS450 4MATIC SUV2023 Mercedes-Benz",
+      "vin": "4JGFF5KE0PA970039",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1d0c56414f46.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLS450 4MATIC SUV2023 Mercedes-Benz",
+      "vin": "4JGFF5KEXPA866612",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f44db77ea500.html",
+      "condition": "used"
+    },
+    {
       "name": "GLS450 4MATIC SUV2026 Mercedes-Benz",
       "vin": "4JGFF5KE4TB506997",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5bd29671abca.html",
@@ -4380,6 +6156,18 @@
       "name": "GLS63 AMG 4MATIC+ SUV2023 Mercedes-Benz",
       "vin": "4JGFF8KE6PA917489",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0b4289f18172.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLS63 AMG 4MATIC+ SUV2026 Mercedes-Benz",
+      "vin": "4JGFF8KE2TB631269",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/33c3e99768e0.html",
+      "condition": "used"
+    },
+    {
+      "name": "GLS63 AMG 4MATIC+ SUV2026 Mercedes-Benz",
+      "vin": "4JGFF8KE4TB591065",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/be78df743250.html",
       "condition": "used"
     },
     {
@@ -4429,12 +6217,32 @@
       "condition": "used"
     },
     {
+      "name": "S63 AMG 4MATIC+ Sedan2018 Mercedes-Benz",
+      "vin": "WDDUG8JB5JA380661",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/42e7d1f01653.html",
+      "condition": "used"
+    },
+    {
+      "name": "SL550 Roadster2013 Mercedes-Benz",
+      "vin": "WDDJK7DA5DF020960",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2adfb3bf56f7.html",
+      "condition": "used",
+      "price": 36995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "SL550 Roadster2015 Mercedes-Benz",
       "vin": "WDDJK7DA7FF036273",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/15f5d899104c.html",
       "condition": "used",
       "price": 57188.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "SL550 Roadster2020 Mercedes-Benz",
+      "vin": "W1KJK7DA8LF061582",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5503ce901f20.html",
+      "condition": "used"
     },
     {
       "name": "SL63 AMG Roadster2022 Mercedes-Benz",
@@ -4479,6 +6287,12 @@
       "condition": "used"
     },
     {
+      "name": "Sprinter 2500 Cargo 144 Low Roof (High)2023 Mercedes-Benz",
+      "vin": "W1W4NBHY4PP535802",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c5096a83454c.html",
+      "condition": "used"
+    },
+    {
       "name": "Sprinter Cargo Van 2500 Standard Roof I4 Diesel HO 1442024 Mercedes-Benz",
       "vin": "W1Y4NBHYXRP683883",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/84adede1808a.html",
@@ -4488,6 +6302,12 @@
       "name": "Sprinter Cargo Van 2500 High Roof I4 Diesel 170 (C)2024 Mercedes-Benz",
       "vin": "W1Y4KCHY1RP656571",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3e42be1fe033.html",
+      "condition": "used"
+    },
+    {
+      "name": "Sprinter Cargo Van 2500 High Roof I4 Diesel 170 (C)2024 Mercedes-Benz",
+      "vin": "W1Y4KCHY1RP656571",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/70b2f6f72b88.html",
       "condition": "used"
     },
     {
@@ -4515,6 +6335,12 @@
       "condition": "used"
     },
     {
+      "name": "COOPER 5 Door2019 MINI",
+      "vin": "WMWXU1C56K2F81902",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2fca89162bcd.html",
+      "condition": "used"
+    },
+    {
       "name": "COOPER SE 3 Door2024 MINI",
       "vin": "WMW13DJ00R2U58833",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/18a361f52335.html",
@@ -4527,12 +6353,24 @@
       "condition": "used"
     },
     {
+      "name": "John Cooper Works2024 MINI",
+      "vin": "WMW73DH03R2V11301",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/cf58f06abc15.html",
+      "condition": "used"
+    },
+    {
       "name": "Lancer SE - CVT2014 Mitsubishi",
       "vin": "JA32U2FU2EU602531",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/653c975fec93.html",
       "condition": "used",
       "price": 6569.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Mirage ES - CVT2023 Mitsubishi",
+      "vin": "ML32AUHJXPH001990",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/74a70266a416.html",
+      "condition": "used"
     },
     {
       "name": "Mirage2024 Mitsubishi",
@@ -4587,6 +6425,38 @@
       "vin": "JN1CF0BB2PM704507",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/511682f2dd61.html",
       "condition": "used"
+    },
+    {
+      "name": "Ariya Evolve e-4orce2023 Nissan",
+      "vin": "JN1CF0BB0PM704277",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/eca34f661a70.html",
+      "condition": "used"
+    },
+    {
+      "name": "ARIYA EVOLVE e-4ORCE AWD2024 Nissan",
+      "vin": "JN1CF0BB5RM739738",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/09594c190d20.html",
+      "condition": "used"
+    },
+    {
+      "name": "ARIYA ENGAGE FWD2024 Nissan",
+      "vin": "JN1AF0BA7RM433011",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/34332e21ac89.html",
+      "condition": "used"
+    },
+    {
+      "name": "ARIYA ENGAGE FWD2025 Nissan",
+      "vin": "JN8AF0BE6SM460680",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c4df0d998315.html",
+      "condition": "used"
+    },
+    {
+      "name": "Frontier Crew Cab PRO-4X at2014 Nissan",
+      "vin": "1N6AD0EV2EN715155",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ba2a20b43751.html",
+      "condition": "used",
+      "price": 18995.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Frontier King Cab 4x4 S2022 Nissan",
@@ -4667,6 +6537,18 @@
       "condition": "used"
     },
     {
+      "name": "Kicks SR CVT2021 Nissan",
+      "vin": "3N1CP5DV8ML524052",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/57f9a8923a2e.html",
+      "condition": "used"
+    },
+    {
+      "name": "Kicks S CVT2021 Nissan",
+      "vin": "3N1CP5BV8ML483201",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9c4c1d8697d0.html",
+      "condition": "used"
+    },
+    {
       "name": "Kicks SR FWD2024 Nissan",
       "vin": "3N1CP5DV3RL515296",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c5cd2bb2bc36.html",
@@ -4682,6 +6564,18 @@
       "name": "Kicks SR AWD2025 Nissan",
       "vin": "3N8AP6DD5SL410772",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2a47fcb031d8.html",
+      "condition": "used"
+    },
+    {
+      "name": "Kicks S AWD2025 Nissan",
+      "vin": "3N1CP5BV5SL465848",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1a92b771a2c7.html",
+      "condition": "used"
+    },
+    {
+      "name": "Kicks SV FWD2025 Nissan",
+      "vin": "3N8AP6CA5SL306855",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/454268646f89.html",
       "condition": "used"
     },
     {
@@ -4753,9 +6647,33 @@
       "condition": "used"
     },
     {
+      "name": "Murano AWD Platinum2025 Nissan",
+      "vin": "5N1AZ3DT6SC104456",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/906d7658a8e0.html",
+      "condition": "used"
+    },
+    {
+      "name": "Murano AWD SV2025 Nissan",
+      "vin": "5N1AZ3BS1SC106321",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/254226e07252.html",
+      "condition": "used"
+    },
+    {
       "name": "Pathfinder S V6 4x4 at2017 Nissan",
       "vin": "5N1DR2MMXHC674520",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a34e0fe88b88.html",
+      "condition": "used"
+    },
+    {
+      "name": "Pathfinder SL V6 4x4 at2017 Nissan",
+      "vin": "5N1DR2MM7HC657268",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3b595e0042e3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Pathfinder SL Premium V6 4x4 at2019 Nissan",
+      "vin": "5N1DR2MM6KC585969",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/29093ff89bea.html",
       "condition": "used"
     },
     {
@@ -4783,15 +6701,61 @@
       "condition": "used"
     },
     {
+      "name": "Pathfinder Rock Creek 4WD at2023 Nissan",
+      "vin": "5N1DR3BE7PC239163",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ffe007304f71.html",
+      "condition": "used"
+    },
+    {
+      "name": "Pathfinder S V6 4x4 at2023 Nissan",
+      "vin": "5N1DR3AC8PC224199",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/41b2bae0c6cb.html",
+      "condition": "used"
+    },
+    {
+      "name": "Pathfinder SV V6 4x4 at2023 Nissan",
+      "vin": "5N1DR3BE4PC247141",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1dc2ae74c4c7.html",
+      "condition": "used"
+    },
+    {
       "name": "Pathfinder SL 4WD2024 Nissan",
       "vin": "5N1DR3CE1RC248975",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6da0408cf591.html",
       "condition": "used"
     },
     {
+      "name": "Qashqai SV FWD CVT2018 Nissan",
+      "vin": "JN1BJ1CP9JW108929",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4f20bb5e825c.html",
+      "condition": "used"
+    },
+    {
       "name": "Qashqai SL AWD CVT2023 Nissan",
       "vin": "JN1BJ1BW0PW102616",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/84df0055344c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Rogue SV AWD CVT2012 Nissan",
+      "vin": "JN8AS5MV6CW357058",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/66e301291677.html",
+      "condition": "used",
+      "price": 7999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Rogue S AWD CVT2013 Nissan",
+      "vin": "JN8AS5MV7DW147599",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d435a6af30c2.html",
+      "condition": "used",
+      "price": 9999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Rogue S CVT2018 Nissan",
+      "vin": "5N1AT2MT1JC822894",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5c20adcf1de6.html",
       "condition": "used"
     },
     {
@@ -4825,6 +6789,12 @@
       "condition": "used"
     },
     {
+      "name": "Rogue SV FWD CVT (2)2021 Nissan",
+      "vin": "5N1AT3BA6MC729588",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/609fb68755f3.html",
+      "condition": "used"
+    },
+    {
       "name": "Rogue S AWD2022 Nissan",
       "vin": "5N1AT3AB2NC678277",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9c46dd1c969f.html",
@@ -4846,6 +6816,12 @@
       "name": "Rogue S AWD CVT2022 Nissan",
       "vin": "5N1AT3AB3NC712839",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c0b33e9f0eba.html",
+      "condition": "used"
+    },
+    {
+      "name": "Rogue S AWD CVT2022 Nissan",
+      "vin": "5N1AT3AB2NC678277",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5aa9663ca31d.html",
       "condition": "used"
     },
     {
@@ -4929,6 +6905,12 @@
       "condition": "used"
     },
     {
+      "name": "Sentra SV2022 Nissan",
+      "vin": "3N1AB8CV4NY221475",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/65fbe6f53273.html",
+      "condition": "used"
+    },
+    {
       "name": "Sentra SR CVT2023 Nissan",
       "vin": "3N1AB8DV0PY277916",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c5a841c560e8.html",
@@ -4989,12 +6971,24 @@
       "condition": "used"
     },
     {
+      "name": "12021 Polestar",
+      "vin": "LPSBE0YL9MB001109",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d1e0857f6a7a.html",
+      "condition": "used"
+    },
+    {
       "name": "Vibe 4D Hatchback2008 Pontiac",
       "vin": "5Y2SL65808Z408393",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0adc4934e3d1.html",
       "condition": "used",
       "price": 5995.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "718 Boxster PDK2021 Porsche",
+      "vin": "WP0CA2A8XMS210707",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0132ea29b652.html",
+      "condition": "used"
     },
     {
       "name": "911 Carrera 4 GTS Cabriolet2024 Porsche",
@@ -5012,6 +7006,12 @@
       "name": "911 Carrera GTS Coupe2025 Porsche",
       "vin": "WP0AB2A99SS225127",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bc19b6c6399e.html",
+      "condition": "used"
+    },
+    {
+      "name": "Cayenne Turbo2019 Porsche",
+      "vin": "WP1AF2AY4KDA80741",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c4c4fb68997f.html",
       "condition": "used"
     },
     {
@@ -5045,9 +7045,21 @@
       "condition": "used"
     },
     {
+      "name": "Cayenne S2020 Porsche",
+      "vin": "WP1AB2AY3LDA28935",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/535841f6268b.html",
+      "condition": "used"
+    },
+    {
       "name": "Cayenne2021 Porsche",
       "vin": "WP1AA2AY0MDA01017",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2bd54d0f78e4.html",
+      "condition": "used"
+    },
+    {
+      "name": "Cayenne S w/Premium Package2021 Porsche",
+      "vin": "WP1AB2AY9MDA28004",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/fecfc657c284.html",
       "condition": "used"
     },
     {
@@ -5057,15 +7069,39 @@
       "condition": "used"
     },
     {
+      "name": "Cayenne GTS2023 Porsche",
+      "vin": "WP1AG2AY1PDA18086",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6a08f50e3b13.html",
+      "condition": "used"
+    },
+    {
+      "name": "Cayenne e-Hybrid AWD2025 Porsche",
+      "vin": "WP1AE2AY0SDA16778",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/280ab0ea8e35.html",
+      "condition": "used"
+    },
+    {
       "name": "Macan S2018 Porsche",
       "vin": "WP1AB2A51JLB35412",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/41a3df13e842.html",
       "condition": "used"
     },
     {
+      "name": "Macan S2018 Porsche",
+      "vin": "WP1AB2A52JLB39226",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/04f257143c76.html",
+      "condition": "used"
+    },
+    {
       "name": "Macan2019 Porsche",
       "vin": "WP1AA2A56KLB07027",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/dad58ab63892.html",
+      "condition": "used"
+    },
+    {
+      "name": "Macan S2021 Porsche",
+      "vin": "WP1AB2A54MLB36168",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c1aeaacd2ca9.html",
       "condition": "used"
     },
     {
@@ -5081,9 +7117,27 @@
       "condition": "used"
     },
     {
+      "name": "Macan2022 Porsche",
+      "vin": "WP1AA2A50NLB10039",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6510577d9fab.html",
+      "condition": "used"
+    },
+    {
+      "name": "Macan S2022 Porsche",
+      "vin": "WP1AG2A56NLB20069",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9c444e0d034c.html",
+      "condition": "used"
+    },
+    {
       "name": "Macan2023 Porsche",
       "vin": "WP1AA2A58PLB06324",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d977dd0c371c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Macan S2023 Porsche",
+      "vin": "WP1AG2A53PLB40699",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e04cde345fc5.html",
       "condition": "used"
     },
     {
@@ -5097,6 +7151,14 @@
       "vin": "WP1AG2A59SLB40232",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ca781e0b8b4b.html",
       "condition": "used"
+    },
+    {
+      "name": "Panamera 4 w/Premium Package Plus2014 Porsche",
+      "vin": "WP0AA2A70EL009778",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7ece42eef85a.html",
+      "condition": "used",
+      "price": 28901.0,
+      "price_currency": "CAD"
     },
     {
       "name": "Panamera 42020 Porsche",
@@ -5120,6 +7182,18 @@
       "name": "Panamera 4 e-Hybrid2023 Porsche",
       "vin": "WP0AE2A76PL120293",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ac3fe88e5439.html",
+      "condition": "used"
+    },
+    {
+      "name": "Panamera 4 E-Hybrid Platinum Edition2023 Porsche",
+      "vin": "WP0AE2A76PL120293",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/fc59b8fddf85.html",
+      "condition": "used"
+    },
+    {
+      "name": "Panamera 4S e-Hybrid2023 Porsche",
+      "vin": "WP0AK2A77PL132171",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/20ce83ff07dc.html",
       "condition": "used"
     },
     {
@@ -5153,6 +7227,12 @@
       "condition": "used"
     },
     {
+      "name": "2500 Rebel 4x4 Crew Cab 6'4 Box2024 Ram",
+      "vin": "3C6UR5EL8RG336955",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5f56d3ecad3c.html",
+      "condition": "used"
+    },
+    {
       "name": "RAM 1500 Classic Crew Cab 4x4 (DS) ST2021 Ram",
       "vin": "3C6RR7KT9MG536225",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3fb4aa6d4aa8.html",
@@ -5171,6 +7251,12 @@
       "condition": "used"
     },
     {
+      "name": "RAM 1500 Classic Crew Cab 4x4 (DS) SLT (140.5 WB 5'7 Box) SWB2023 Ram",
+      "vin": "1C6RR7LT9PS591933",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/90f510116372.html",
+      "condition": "used"
+    },
+    {
       "name": "RAM 1500 Crew Cab 4x4 (DT) Rebel SWB2022 Ram",
       "vin": "1C6SRFLT5NN472994",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9662548b957a.html",
@@ -5183,12 +7269,24 @@
       "condition": "used"
     },
     {
+      "name": "RAM 1500 Crew Cab 4x4 (DT) Limited SWB2023 Ram",
+      "vin": "1C6SRFHT7PN691709",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c5bcbd176a85.html",
+      "condition": "used"
+    },
+    {
       "name": "RAM 1500 Crew Cab 4x4 Laramie (149 WB 6'4 Box)2014 Ram",
       "vin": "1C6RR7NT8ES447171",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5abad1ee63a8.html",
       "condition": "used",
       "price": 17999.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 Crew Cab 4x4 ST (140.5 WB - 5.7 Box)2016 Ram",
+      "vin": "3C6RR7KT3GG279888",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bb945dfa3131.html",
+      "condition": "used"
     },
     {
       "name": "RAM 1500 Crew Cab 4x4 Laramie 4x4 Diesel Short Bed2018 Ram",
@@ -5245,15 +7343,39 @@
       "condition": "used"
     },
     {
+      "name": "Crosstrek Touring Pkg CVT2017 Subaru",
+      "vin": "JF2GPABC2HH264052",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bfa615e00b30.html",
+      "condition": "used"
+    },
+    {
       "name": "Crosstrek Limited CVT2019 Subaru",
       "vin": "JF2GTALC0KH232380",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/491c745c8882.html",
       "condition": "used"
     },
     {
+      "name": "Crosstrek Sport w/ Eyesight CVT2019 Subaru",
+      "vin": "JF2GTAGCXK8399288",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/88f1dc06d35d.html",
+      "condition": "used"
+    },
+    {
       "name": "Crosstrek Limited CVT2021 Subaru",
       "vin": "JF2GTHNC5M8283270",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0b14d62116ee.html",
+      "condition": "used"
+    },
+    {
+      "name": "Crosstrek Outdoor CVT2021 Subaru",
+      "vin": "JF2GTHSC3MH368807",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/97d1221bdf4d.html",
+      "condition": "used"
+    },
+    {
+      "name": "Crosstrek Touring CVT2022 Subaru",
+      "vin": "JF2GTAPC5NH232597",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d8c2e5cdc1c6.html",
       "condition": "used"
     },
     {
@@ -5323,9 +7445,39 @@
       "condition": "used"
     },
     {
+      "name": "Crosstrek2024 Subaru",
+      "vin": "JF2GUHNC8RH283199",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ecab4f9bf587.html",
+      "condition": "used"
+    },
+    {
+      "name": "Crosstrek Onyx CVT2024 Subaru",
+      "vin": "JF2GUHFC0RH386731",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/668faafb358e.html",
+      "condition": "used"
+    },
+    {
+      "name": "Crosstrek Onyx CVT2024 Subaru",
+      "vin": "JF2GUHFC2RH286338",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7cc9cabae486.html",
+      "condition": "used"
+    },
+    {
+      "name": "Crosstrek Convenience CVT2024 Subaru",
+      "vin": "JF2GUABC3RH347757",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d39920e58255.html",
+      "condition": "used"
+    },
+    {
       "name": "Crosstrek Touring CVT2025 Subaru",
       "vin": "JF2GUADC3SH262999",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4421e8dd6a37.html",
+      "condition": "used"
+    },
+    {
+      "name": "Crosstrek Convenience CVT2025 Subaru",
+      "vin": "JF2GUABC2SH244156",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b519a64052a6.html",
       "condition": "used"
     },
     {
@@ -5437,6 +7589,12 @@
       "condition": "used"
     },
     {
+      "name": "Crosstrek Touring CVT2026 Subaru",
+      "vin": "JF2GUHDC1T8247783",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/cd6cd16ca0c2.html",
+      "condition": "used"
+    },
+    {
       "name": "Forester 2.5 X at2007 Subaru",
       "vin": "JF1SG636X7H714873",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/940e0c0f3b08.html",
@@ -5448,6 +7606,12 @@
       "name": "Forester Convenience CVT2021 Subaru",
       "vin": "JF2SKEFC7MH550581",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b11425246d10.html",
+      "condition": "used"
+    },
+    {
+      "name": "Forester Sport CVT2021 Subaru",
+      "vin": "JF2SKEMC5MH472384",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/783d640b0977.html",
       "condition": "used"
     },
     {
@@ -5496,6 +7660,12 @@
       "name": "Forester Touring 2.5L CVT2025 Subaru",
       "vin": "JF2SLDDC6SH543936",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/48718d17a211.html",
+      "condition": "used"
+    },
+    {
+      "name": "Forester Convenience 2.5L CVT2025 Subaru",
+      "vin": "JF2SLDAC6SH565309",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/50c96d8508ca.html",
       "condition": "used"
     },
     {
@@ -5703,9 +7873,47 @@
       "condition": "used"
     },
     {
+      "name": "Forester Touring 2.5L CVT2026 Subaru",
+      "vin": "JF2SLDDC8TH462325",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f73d04652767.html",
+      "condition": "used"
+    },
+    {
+      "name": "Forester Convenience 2.5L CVT2026 Subaru",
+      "vin": "JF2SLDAC0TH462632",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/1051ff3d2c15.html",
+      "condition": "used"
+    },
+    {
+      "name": "Forester Convenience 2.5L CVT2026 Subaru",
+      "vin": "JF2SLDAC4TH463895",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/814db49e1602.html",
+      "condition": "used"
+    },
+    {
+      "name": "Forester Touring 2.5L CVT2026 Subaru",
+      "vin": "JF2SLDDC8TH462566",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/41af6b831019.html",
+      "condition": "used"
+    },
+    {
+      "name": "Impreza AS-IS | 5Dr 2.5 I Ltd at2010 Subaru",
+      "vin": "JF1GH6A66AH825286",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f5919c24aa9d.html",
+      "condition": "used",
+      "price": 6900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Impreza RS AWD2024 Subaru",
       "vin": "JF1GUHJC0R8266343",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d327fd69006c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Impreza RS CVT2025 Subaru",
+      "vin": "JF1GUHJC0S8247622",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/71878e1e1a34.html",
       "condition": "used"
     },
     {
@@ -5739,6 +7947,20 @@
       "condition": "used"
     },
     {
+      "name": "Legacy Sedan 2.5 I Limited at2010 Subaru",
+      "vin": "4S3BMGK69A3238291",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9fd0c995508f.html",
+      "condition": "used",
+      "price": 4900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Outback 3.6R Limited w/ Technology at2016 Subaru",
+      "vin": "4S4BSFNC7G3212228",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/26ab94401a6c.html",
+      "condition": "used"
+    },
+    {
       "name": "Outback 2.5i Limited w/ Eyesight at2018 Subaru",
       "vin": "4S4BSDNC4J3381344",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/03a2c443450b.html",
@@ -5769,6 +7991,12 @@
       "condition": "used"
     },
     {
+      "name": "Outback Limited XT AWD2024 Subaru",
+      "vin": "4S4BTHND6R3188850",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/40b63bd2a60f.html",
+      "condition": "used"
+    },
+    {
       "name": "Outback 2.4L Premier XT Turbo2025 Subaru",
       "vin": "4S4BTHPDXS3245957",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8a2061baa3b0.html",
@@ -5790,6 +8018,12 @@
       "name": "Outback 2.4L Wilderness Turbo2025 Subaru",
       "vin": "4S4BTHTD753167501",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ac61db147baa.html",
+      "condition": "used"
+    },
+    {
+      "name": "Outback 2.4L Wilderness Turbo2025 Subaru",
+      "vin": "4S4BTHTD7S3167501",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4c11ec0a5391.html",
       "condition": "used"
     },
     {
@@ -5835,6 +8069,14 @@
       "condition": "used"
     },
     {
+      "name": "XV Crosstrek Sport Pkg CVT2014 Subaru",
+      "vin": "JF2GPAVC1E8250862",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c1d173cf3981.html",
+      "condition": "used",
+      "price": 14999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Model 3 Standard Range Plus2020 Tesla",
       "vin": "5YJ3E1EA4LF780063",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/00a02922e48d.html",
@@ -5850,6 +8092,24 @@
       "name": "Model 3 Standard Range Plus2021 Tesla",
       "vin": "5YJ3E1EA2MF048211",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/74ed7d598dd0.html",
+      "condition": "used"
+    },
+    {
+      "name": "Model 3 Standard Range Plus2021 Tesla",
+      "vin": "5YJ3E1EA2MF030713",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6db6069b5104.html",
+      "condition": "used"
+    },
+    {
+      "name": "Model 3 Standard Range Plus2021 Tesla",
+      "vin": "5YJ3E1EA9MF843076",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b53e890fcbce.html",
+      "condition": "used"
+    },
+    {
+      "name": "Model 3 Standard Range Plus2021 Tesla",
+      "vin": "5YJ3E1EA8MF994555",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0d6582dadc8f.html",
       "condition": "used"
     },
     {
@@ -5874,6 +8134,18 @@
       "name": "Model X2022 Tesla",
       "vin": "7SAXCDE54NF338854",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f3f2cfbcb2f6.html",
+      "condition": "used"
+    },
+    {
+      "name": "Model X Plaid2022 Tesla",
+      "vin": "7SAXCBE60NF346513",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bc9b7bf9d1c9.html",
+      "condition": "used"
+    },
+    {
+      "name": "Model X2022 Tesla",
+      "vin": "7SAXCDE51NF345003",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a8ef97db48f4.html",
       "condition": "used"
     },
     {
@@ -5907,9 +8179,45 @@
       "condition": "used"
     },
     {
+      "name": "Model Y Standard Range2021 Tesla",
+      "vin": "5YJYGDED6MF132463",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4bc91b69cc49.html",
+      "condition": "used"
+    },
+    {
       "name": "Model Y Performance2022 Tesla",
       "vin": "7SAYGDEF7NF544221",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/613bca80d01d.html",
+      "condition": "used"
+    },
+    {
+      "name": "Model Y Long Range2025 Tesla",
+      "vin": "7SAYGDEEXSF221414",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9bc599eeedf9.html",
+      "condition": "used"
+    },
+    {
+      "name": "Model Y Premium AWD2026 Tesla",
+      "vin": "XP7YGDEEXTB758541",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/ce0198d1b7d3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Model Y Premium AWD2026 Tesla",
+      "vin": "XP7YGDEE7TB755550",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/613b72320f80.html",
+      "condition": "used"
+    },
+    {
+      "name": "4Runner Hybrid Platinum w/Fixed Running Board2025 Toyota",
+      "vin": "JTEVB5BR2S5021202",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4521ffb2d966.html",
+      "condition": "used"
+    },
+    {
+      "name": "4Runner Hybrid Trailhunter2025 Toyota",
+      "vin": "JTEVB5BR4S5001629",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a9ee8b1b9df2.html",
       "condition": "used"
     },
     {
@@ -5943,6 +8251,12 @@
       "condition": "used"
     },
     {
+      "name": "4Runner2022 Toyota",
+      "vin": "JTENU5JR3N6078230",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/59b93160c386.html",
+      "condition": "used"
+    },
+    {
       "name": "4Runner2023 Toyota",
       "vin": "JTEKU5JRXP6105087",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/15e34c261a5e.html",
@@ -5955,9 +8269,27 @@
       "condition": "used"
     },
     {
+      "name": "4Runner2023 Toyota",
+      "vin": "JTENU5JR7P6104668",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5cc6e7db12d2.html",
+      "condition": "used"
+    },
+    {
       "name": "4Runner2025 Toyota",
       "vin": "JTEVA5BR7S5054778",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/28d91100e41c.html",
+      "condition": "used"
+    },
+    {
+      "name": "bZ4X XLE AWD2023 Toyota",
+      "vin": "JTMABACA5PA040264",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/64ba081420ec.html",
+      "condition": "used"
+    },
+    {
+      "name": "Camry Hybrid LE2023 Toyota",
+      "vin": "4T1C31AK9PU612657",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9b4c11059d78.html",
       "condition": "used"
     },
     {
@@ -5973,15 +8305,33 @@
       "condition": "used"
     },
     {
+      "name": "Corolla Hybrid Hybrid2021 Toyota",
+      "vin": "JTDBAMDE8MJ001612",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/4026654db5bd.html",
+      "condition": "used"
+    },
+    {
       "name": "Corolla Hybrid Hybrid2022 Toyota",
       "vin": "JTDBAMDE2N3006309",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/524a8e88d3de.html",
       "condition": "used"
     },
     {
+      "name": "Corolla Hybrid Hybrid2022 Toyota",
+      "vin": "JTDBAMDE2N3006214",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/25c490bc1436.html",
+      "condition": "used"
+    },
+    {
       "name": "Corolla Hybrid LE AWD2025 Toyota",
       "vin": "JTDBDMHE7S3017285",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b9d6a4378aaf.html",
+      "condition": "used"
+    },
+    {
+      "name": "Corolla 4-door Sedan SE CVTi-S2017 Toyota",
+      "vin": "2T1BURHE8HC812620",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8e2cebb621dd.html",
       "condition": "used"
     },
     {
@@ -6000,6 +8350,18 @@
       "name": "GR Corolla Core2024 Toyota",
       "vin": "JTNABAAE0RA012974",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/032374c826cb.html",
+      "condition": "used"
+    },
+    {
+      "name": "Grand Highlander Hyb rid XLE AW2026 Toyota",
+      "vin": "5TDACAB50TS114320",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/b667b93cc576.html",
+      "condition": "used"
+    },
+    {
+      "name": "Highlander Hybrid Limited AWD2022 Toyota",
+      "vin": "5TDDZRBH3NS214015",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f22ec4ca4776.html",
       "condition": "used"
     },
     {
@@ -6047,9 +8409,29 @@
       "condition": "used"
     },
     {
+      "name": "Matrix FWD 4A2013 Toyota",
+      "vin": "2T1KU4EE2DC967438",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e1efbffdb556.html",
+      "condition": "used",
+      "price": 15900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Prius Plug-in Hybrid SE2026 Toyota",
+      "vin": "JTDACACU4T3073830",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6891b3518241.html",
+      "condition": "used"
+    },
+    {
       "name": "Prius Prime SE2023 Toyota",
       "vin": "JTDACACUXP3009426",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0e91d0160a8e.html",
+      "condition": "used"
+    },
+    {
+      "name": "RAV4 Hybrid Limited2019 Toyota",
+      "vin": "2T3DWRFV6KW033896",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/27d8f145ab6c.html",
       "condition": "used"
     },
     {
@@ -6091,15 +8473,39 @@
       "condition": "used"
     },
     {
+      "name": "RAV4 Limited AWD2021 Toyota",
+      "vin": "2T3D1RFVXMC167202",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f25953bde84a.html",
+      "condition": "used"
+    },
+    {
       "name": "RAV4 Limited AWD2022 Toyota",
       "vin": "2T3D1RFV9NC271388",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e48ca4a0d2b1.html",
       "condition": "used"
     },
     {
+      "name": "RAV4 XLE AWD2024 Toyota",
+      "vin": "2T3R1RFV0RC405930",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/5ed0d4c5e9eb.html",
+      "condition": "used"
+    },
+    {
+      "name": "RAV4 XLE AWD2025 Toyota",
+      "vin": "2T3R1RFV1SW618826",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0c04d1436a42.html",
+      "condition": "used"
+    },
+    {
       "name": "Sequoia Hybrid 4x4 TRD Off Road2023 Toyota",
       "vin": "7SVAAABA0PX015148",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/19e7ca5334fb.html",
+      "condition": "used"
+    },
+    {
+      "name": "Sequoia Hybrid TRD Off Road2023 Toyota",
+      "vin": "7SVAAABA0PX015148",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/2dfa4711e19c.html",
       "condition": "used"
     },
     {
@@ -6115,6 +8521,24 @@
       "condition": "used"
     },
     {
+      "name": "Sequoia Platinum2021 Toyota",
+      "vin": "5TDGY5B16MS182221",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9a1242026b1c.html",
+      "condition": "used"
+    },
+    {
+      "name": "Sienna Hybrid Sienna XSE 7-Pass Hybrid2021 Toyota",
+      "vin": "5TDGRKEC6MS052139",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/591586ff001a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Sienna Hybrid Limited AWD 7-Pass2021 Toyota",
+      "vin": "5TDGSKFCXMS026369",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9eeb54092438.html",
+      "condition": "used"
+    },
+    {
       "name": "Sienna Hybrid XSE 7-Pass2025 Toyota",
       "vin": "5TDGRKEC2SS264212",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/d319dc94313a.html",
@@ -6127,15 +8551,51 @@
       "condition": "used"
     },
     {
+      "name": "Sienna Hybrid Limited AWD 7-Pass2025 Toyota",
+      "vin": "5TDGSKFCXSS180514",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bd5c369c76b4.html",
+      "condition": "used"
+    },
+    {
       "name": "Sienna Hybrid Sienna XLE 8-Pass2026 Toyota",
       "vin": "5TDGRKEC7TS293996",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/a4e204dd2b58.html",
       "condition": "used"
     },
     {
+      "name": "Sienna XLE LTD 7-Passenger V62017 Toyota",
+      "vin": "5TDDZ3DC7HS151004",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/8cf4b37af0bc.html",
+      "condition": "used"
+    },
+    {
+      "name": "Sienna LE Hybrid2022 Toyota",
+      "vin": "5TDGRKEC5NS124191",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c414af162c43.html",
+      "condition": "used"
+    },
+    {
       "name": "Tacoma 4X4 Tacoma TRD Sport Double Cab at2024 Toyota",
       "vin": "3TYLB5JN4RT048047",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7e4028ec2b4a.html",
+      "condition": "used"
+    },
+    {
+      "name": "Tacoma 4X4 Tacoma Double Cab AT2025 Toyota",
+      "vin": "3TYLB5JN2ST061918",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e9ad7f7d6281.html",
+      "condition": "used"
+    },
+    {
+      "name": "Tacoma Hybrid 4X4 Double Cab Trailhunter 6-ft Bed2025 Toyota",
+      "vin": "3TYLC5LN4ST031278",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/389146508777.html",
+      "condition": "used"
+    },
+    {
+      "name": "Tacoma Hybrid Tacoma HV Double Cab2026 Toyota",
+      "vin": "3TYLC5LN6TT072027",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/e062e7751043.html",
       "condition": "used"
     },
     {
@@ -6154,6 +8614,12 @@
       "name": "Tundra 4X4 Tundra CrewMax Platinum2022 Toyota",
       "vin": "5TFMA5DB5NX046574",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/39f342b02e89.html",
+      "condition": "used"
+    },
+    {
+      "name": "Tundra 4X4 Tundra CrewMax SR2022 Toyota",
+      "vin": "5TFLA5DB6NX014826",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3a3ef82e60fe.html",
       "condition": "used"
     },
     {
@@ -6187,6 +8653,20 @@
       "condition": "used"
     },
     {
+      "name": "Tundra Hybrid CrewMax Limited2025 Toyota",
+      "vin": "5TFWC5DB0SX094465",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/dd3577cf8455.html",
+      "condition": "used"
+    },
+    {
+      "name": "Venza AWD 6A2012 Toyota",
+      "vin": "4T3BA3BB3CU030888",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/44f2157953a7.html",
+      "condition": "used",
+      "price": 14999.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Venza V6 AWD 6A2013 Toyota",
       "vin": "4T3BK3BB9DU076546",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/888df18b8f09.html",
@@ -6201,6 +8681,12 @@
       "condition": "used"
     },
     {
+      "name": "Atlas Cross Sport Highline 2.0 TSI 4MOTION2024 Volkswagen",
+      "vin": "1V2BE2CA7RC237914",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/36adab822583.html",
+      "condition": "used"
+    },
+    {
       "name": "Atlas Cross Sport Execline 2.0 TSI 4MOTION2025 Volkswagen",
       "vin": "1V2FE2CA4SC213979",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/c2fcbea32f23.html",
@@ -6210,6 +8696,18 @@
       "name": "Beetle Wolfsburg Edition Convertible 2.0T 6sp at w/Tip2019 Volkswagen",
       "vin": "3VW5DAAT5KM502332",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/efba65ba47e3.html",
+      "condition": "used"
+    },
+    {
+      "name": "Beetle Wolfsburg Edition Coupe 2.0T 6sp at w/Tip2019 Volkswagen",
+      "vin": "3VWJD7AT7KM714232",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/3f9dde56ed29.html",
+      "condition": "used"
+    },
+    {
+      "name": "CC Sportline 2.0T2016 Volkswagen",
+      "vin": "WVWBN7ANXGE511399",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f2d253f9dab0.html",
       "condition": "used"
     },
     {
@@ -6228,6 +8726,12 @@
       "name": "Golf 5-Dr 1.4T Comfortline  8sp at2021 Volkswagen",
       "vin": "3VWG57AU8MM003884",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/74a225be7c42.html",
+      "condition": "used"
+    },
+    {
+      "name": "Golf 5-Dr 1.4T Comfortline 8sp at w/Tip2021 Volkswagen",
+      "vin": "3VWG57AU8MM003884",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/162f427c3f06.html",
       "condition": "used"
     },
     {
@@ -6255,9 +8759,21 @@
       "condition": "used"
     },
     {
+      "name": "Jetta Trendline plus 1.4T 6sp at w/Tip2016 Volkswagen",
+      "vin": "3VW267AJ9GM413997",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/76ebb5a4c3ad.html",
+      "condition": "used"
+    },
+    {
       "name": "Jetta Execline 1.4T 8sp at w/Tip2021 Volkswagen",
       "vin": "3VWG57BU2MM029296",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/94486e16a383.html",
+      "condition": "used"
+    },
+    {
+      "name": "Jetta Highline 1.5 T 8Sp at w/Tip2022 Volkswagen",
+      "vin": "3VWGM7BU0NM001288",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/0e7cc3c4a0c8.html",
       "condition": "used"
     },
     {
@@ -6303,9 +8819,21 @@
       "condition": "used"
     },
     {
+      "name": "XC60 T6 AWD R-Design2019 Volvo",
+      "vin": "LYVA22RM7KB367385",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/f3ea567be9b7.html",
+      "condition": "used"
+    },
+    {
       "name": "XC60 B6 AWD Momentum2022 Volvo",
       "vin": "LYV062RK5NB902328",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/7cf073b2725e.html",
+      "condition": "used"
+    },
+    {
+      "name": "XC60 Ultra Dark Theme2026 Volvo",
+      "vin": "YV4M12RM9T1434705",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/6d51353c1b14.html",
       "condition": "used"
     },
     {
@@ -6318,6 +8846,12 @@
       "name": "XC90 T6 AWD Momentum (6-Seat)2020 Volvo",
       "vin": "YV4A22PK1L1622619",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/bd0b7fd05638.html",
+      "condition": "used"
+    },
+    {
+      "name": "XC90 B6 AWD Core Bright Theme 7-Seater2024 Volvo",
+      "vin": "YV4062PKXR1201684",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-richmond-mirror/used/9e7c5c0ac35a.html",
       "condition": "used"
     },
     {
